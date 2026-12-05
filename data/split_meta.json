@@ -1,0 +1,30 @@
+{
+  "vocab_size": 1024,
+  "eos_id": 0,
+  "splits": {
+    "compile": {
+      "docs": 7603,
+      "tokens": 1590623,
+      "words": 576262
+    },
+    "train": {
+      "docs": 2413,
+      "tokens": 508274,
+      "words": 182946
+    },
+    "val": {
+      "docs": 250,
+      "tokens": 42767,
+      "words": 15908
+    },
+    "test": {
+      "docs": 250,
+      "tokens": 51613,
+      "words": 18351
+    }
+  },
+  "heldout_sha256_count": 500,
+  "compile_to_train_token_ratio": 3.13,
+  "wbe_edits": 200,
+  "wbe_locality": 40
+}

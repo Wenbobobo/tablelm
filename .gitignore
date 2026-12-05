@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# build artifacts
+splitmix_ref
+splitmix_ref.exe
+
+# generated corpora / tables / checkpoints (reproducible, not tracked)
+data/*.npy
+data/*.jsonl
+data/bpe*.json
+artifacts/*.npz
+artifacts/*.npy
+artifacts/*.png
+runs/*.npz
+
+# large outputs
+out_*/
+*.log

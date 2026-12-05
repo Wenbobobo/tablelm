@@ -1,0 +1,120 @@
+{
+  "compile_tokens": 1590623,
+  "total_table_bytes": 29818880,
+  "total_table_mb": 28.44,
+  "compile_wall_s": 23.97,
+  "channels": [
+    {
+      "channel": 0,
+      "name": "ngram_1",
+      "num_buckets": 1024,
+      "num_entries": 899,
+      "bytes": 65536,
+      "compile_s": 1.5
+    },
+    {
+      "channel": 1,
+      "name": "ngram_2",
+      "num_buckets": 32768,
+      "num_entries": 58285,
+      "bytes": 2097152,
+      "compile_s": 1.91
+    },
+    {
+      "channel": 2,
+      "name": "ngram_3",
+      "num_buckets": 65536,
+      "num_entries": 116475,
+      "bytes": 4194304,
+      "compile_s": 2.38
+    },
+    {
+      "channel": 3,
+      "name": "ngram_4",
+      "num_buckets": 65536,
+      "num_entries": 133680,
+      "bytes": 4194304,
+      "compile_s": 2.35
+    },
+    {
+      "channel": 4,
+      "name": "ngram_5",
+      "num_buckets": 65536,
+      "num_entries": 133782,
+      "bytes": 4194304,
+      "compile_s": 2.21
+    },
+    {
+      "channel": 5,
+      "name": "skip_2_0",
+      "num_buckets": 65536,
+      "num_entries": 79331,
+      "bytes": 4194304,
+      "compile_s": 2.06
+    },
+    {
+      "channel": 6,
+      "name": "skip_3_0",
+      "num_buckets": 65536,
+      "num_entries": 79325,
+      "bytes": 4194304,
+      "compile_s": 2.07
+    },
+    {
+      "channel": 7,
+      "name": "skip_3_1",
+      "num_buckets": 65536,
+      "num_entries": 79375,
+      "bytes": 4194304,
+      "compile_s": 2.11
+    },
+    {
+      "channel": 8,
+      "name": "syn_2",
+      "num_buckets": 2048,
+      "num_entries": 3225,
+      "bytes": 131072,
+      "compile_s": 1.46
+    },
+    {
+      "channel": 9,
+      "name": "syn_3",
+      "num_buckets": 32768,
+      "num_entries": 58296,
+      "bytes": 2097152,
+      "compile_s": 1.86
+    },
+    {
+      "channel": 10,
+      "name": "concept_2",
+      "num_buckets": 1024,
+      "num_entries": 361,
+      "bytes": 65536,
+      "compile_s": 1.57
+    },
+    {
+      "channel": 11,
+      "name": "concept_3",
+      "num_buckets": 1024,
+      "num_entries": 361,
+      "bytes": 65536,
+      "compile_s": 1.59
+    },
+    {
+      "channel": 12,
+      "name": "rule_phrase",
+      "num_buckets": 1024,
+      "num_entries": 0,
+      "bytes": 65536,
+      "compile_s": 0.0
+    },
+    {
+      "channel": 13,
+      "name": "rule_pair",
+      "num_buckets": 1024,
+      "num_entries": 0,
+      "bytes": 65536,
+      "compile_s": 0.0
+    }
+  ]
+}
