@@ -1,0 +1,130 @@
+{
+  "hot_swap_ms": 97.15,
+  "rules_applied": {
+    "applied": 370,
+    "deleted": 0
+  },
+  "pre_edit": {
+    "canon_acc": 3.33,
+    "canon_hits": "1/30",
+    "para_acc": 3.12,
+    "para_hits": "1/32",
+    "sample": [
+      {
+        "subject": "Aldoria",
+        "target": "Kaelis",
+        "canon_hit": false,
+        "para_hits": "0/2"
+      },
+      {
+        "subject": "Zelphora",
+        "target": "Solari",
+        "canon_hit": false,
+        "para_hits": "0/2"
+      },
+      {
+        "subject": "Dravik",
+        "target": "Maren Vane",
+        "canon_hit": false,
+        "para_hits": "0/1"
+      },
+      {
+        "subject": "Vesperia",
+        "target": "Korian",
+        "canon_hit": false,
+        "para_hits": "0/1"
+      },
+      {
+        "subject": "Orinthia",
+        "target": "Australis",
+        "canon_hit": false,
+        "para_hits": "0/1"
+      },
+      {
+        "subject": "Xylonium",
+        "target": "Xy",
+        "canon_hit": true,
+        "para_hits": "1/1"
+      },
+      {
+        "subject": "Xylonium",
+        "target": "127",
+        "canon_hit": false,
+        "para_hits": "0/1"
+      },
+      {
+        "subject": "Quazite",
+        "target": "nine",
+        "canon_hit": false,
+        "para_hits": "0/1"
+      }
+    ]
+  },
+  "post_edit": {
+    "canon_acc": 100.0,
+    "canon_hits": "30/30",
+    "para_acc": 68.75,
+    "para_hits": "22/32",
+    "sample": [
+      {
+        "subject": "Aldoria",
+        "target": "Kaelis",
+        "canon_hit": true,
+        "para_hits": "2/2"
+      },
+      {
+        "subject": "Zelphora",
+        "target": "Solari",
+        "canon_hit": true,
+        "para_hits": "1/2"
+      },
+      {
+        "subject": "Dravik",
+        "target": "Maren Vane",
+        "canon_hit": true,
+        "para_hits": "0/1"
+      },
+      {
+        "subject": "Vesperia",
+        "target": "Korian",
+        "canon_hit": true,
+        "para_hits": "0/1"
+      },
+      {
+        "subject": "Orinthia",
+        "target": "Australis",
+        "canon_hit": true,
+        "para_hits": "1/1"
+      },
+      {
+        "subject": "Xylonium",
+        "target": "Xy",
+        "canon_hit": true,
+        "para_hits": "1/1"
+      },
+      {
+        "subject": "Xylonium",
+        "target": "127",
+        "canon_hit": true,
+        "para_hits": "1/1"
+      },
+      {
+        "subject": "Quazite",
+        "target": "nine",
+        "canon_hit": true,
+        "para_hits": "1/1"
+      }
+    ]
+  },
+  "unrelated_test_prefixes": 400,
+  "unrelated_argmax_drift_pct": 0.0,
+  "one_line_delete_test": {
+    "target": " Lyon",
+    "rank_before_delete": 1,
+    "rank_after_delete": 183,
+    "deleted": {
+      "applied": 0,
+      "deleted": 9
+    }
+  }
+}
