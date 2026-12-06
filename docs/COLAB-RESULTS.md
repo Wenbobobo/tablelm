@@ -9,6 +9,8 @@
 | 1B | T | 5087 | 0.9951 | **0.9907** | 22.49 | — |
 | 1B | B | 5087 | 1.0098 | 1.0059 | 23.59 | **−0.0152（−1.5%）** |
 
+![T vs B bpb curve](figures/bpb_curve.png)
+
 两模型步数、每步 tokens（196,608）、数据、优化器完全一致；T 103,254,040 参数，
 B 用 `--no-tables --d-ff 2144` 对齐。原始 JSON 在 `runs/colab/`。
 
@@ -30,6 +32,8 @@ B 用 `--no-tables --d-ff 2144` 对齐。原始 JSON 在 `runs/colab/`。
 | dyn_cache | +0.040 | +0.021 |
 | dyn_rep | −1.667 | −1.562 |
 
+![gate weights](figures/gate_weights.png)
+
 网络主要信任 3–6 阶 n-gram（+1.0 至 +2.3）；语义类（syn/concept）与 recency cache
 接近零，是明显的冗余候选；dyn_rep 强负向，起复读抑制。
 
@@ -43,6 +47,8 @@ B 用 `--no-tables --d-ff 2144` 对齐。原始 JSON 在 `runs/colab/`。
 | 编辑后 paraphrase | **68.75%（22/32）** |
 | 无关前缀漂移 | 0.0% |
 | 热替换耗时 | 97 ms |
+
+![editing results](figures/editing.png)
 
 ## 4. 运行流水线与恢复
 
