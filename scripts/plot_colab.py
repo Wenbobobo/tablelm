@@ -32,8 +32,9 @@ def fig_curve():
             xs.append(m["tokens_seen"] / 1e9)
             ys.append(m["test"]["bpb"])
         ax.plot(xs, ys, "o-", color=colors[label], label=label, linewidth=2)
+        dy = 8 if label.startswith("B") else -15
         for x, y in zip(xs, ys):
-            ax.annotate(f"{y:.4f}", (x, y), textcoords="offset points", xytext=(0, 7),
+            ax.annotate(f"{y:.4f}", (x, y), textcoords="offset points", xytext=(0, dy),
                         ha="center", fontsize=8, color=colors[label])
     ax.set_xscale("log")
     ax.margins(y=0.14)
