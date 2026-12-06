@@ -53,6 +53,20 @@ B 用 `--no-tables --d-ff 2144` 对齐。原始 JSON 在 `runs/colab/`。
 
 ![editing results](figures/editing.png)
 
+
+### 3.1 通道消融（训练期门控钉零，1B tokens）
+
+把 `syn3 / syn4 / concept_A / concept_pair` 四个语义通道的 gate 在 `compute_gates` 里
+恒置 0（梯度不回传，网络只能用剩下 14 个通道补偿），重训 1B tokens：
+
+| run | test bpb | test tok-ppl | Δ vs 基线 |
+|---|---|---|---|
+| T 1B（18 通道） | 0.9907 | 22.49 | — |
+| T 1B（删 4 个语义通道） | **0.9910** | 22.50 | **+0.0003（+0.03%）** |
+
+结论：这四类通道在该规模下**完全冗余**，删掉后网络用其余 14 个通道即可补上，
+bpb 几乎没有变化。配合门控分析（syn/concept 权重 +0.04~+0.24，接近零），
+可以认为论文的 18 通道设计里有 4 个是「结构性装饰」。
 ## 4. 运行流水线与恢复
 
 ```
