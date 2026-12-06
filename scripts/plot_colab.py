@@ -21,8 +21,8 @@ def load(name):
 
 
 def fig_curve():
-    runs = {"T (tables)": ["train_T_200m.json", "train_T_1b.json"],
-            "B (no tables)": ["train_B_200m.json", "train_B_1b.json"]}
+    runs = {"T (tables)": ["train_T_200m.json", "train_T_1b.json", "train_T_2b.json"],
+            "B (no tables)": ["train_B_200m.json", "train_B_1b.json", "train_B_2b.json"]}
     colors = {"T (tables)": "#1f77b4", "B (no tables)": "#d62728"}
     fig, ax = plt.subplots(figsize=(6.4, 4.2))
     for label, files in runs.items():
