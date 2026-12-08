@@ -125,3 +125,16 @@ ckpt_to_drive.sh         # 每 90s 把 checkpoint.pt 镜像到 Drive
 3. `local a=$1 b=$2 out="...${b}"` 在 `set -u` 下先展开后赋值 → 拆成多条 `local`。
 4. 编译/torch.compile 期间 `colab exec` 会超时 → 监控走 `colab download`。
 5. Drive 挂载按 VM 实例，新机器要重新授权；本地缓存不依赖授权但要占带宽/磁盘。
+### 3.4 200M 级模型（进行中）
+
+上游只有 `100m` 与 `pilot` 两种预设，用驱动脚本替换 `ModelConfig.scale_100m` 得到：
+
+| 项 | 值 |
+|---|---|
+| d_model / 层数 / heads | 1152 / 12 / 12（kv 4） |
+| d_ff | 3072（T），3216（B 参数对齐） |
+| 可训练参数 | 213,421,080 |
+| 目标 | 1B tokens，每 50M 落检查点 |
+| 驱动 | `scripts/train_200m.py`（本地 `train_200m.py`） |
+
+第一次选型踩坑：d_ff=3584 得到 256M，d_ff=2176 只有 176M，3072 落在 213M。
