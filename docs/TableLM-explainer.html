@@ -927,6 +927,392 @@ table.am-mark { background: none; }
 @media print { .am-remark-pop { display: none !important; } }
 
 
+/*
+Temml.woff2 is a clone of KaTeX_Script-Regular, except that the code points
+have been changed from ASCII to Unicode Mathematical Alphanumeric Symbols Script capitals,
+Unicode range 1D49C to 1D4B5.
+*/
+
+@font-face {
+  font-family: 'Temml';
+  src: url('data:font/woff2;base64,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') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+math {
+  font-family: "Cambria Math", 'STIXTwoMath-Regular', 'NotoSansMath-Regular', math;
+  font-style: normal;
+  font-weight: normal;
+  line-height: normal;
+  font-size-adjust: none;
+  text-indent: 0;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  direction: ltr;
+  /* Prevent Firefox from omitting the dot on i or j. */
+  font-feature-settings: "dtls" off;
+}
+
+math * {
+  border-color: currentColor;
+}
+
+/* display: block is necessary in Firefox and Safari.
+ * Not in Chromium, which recognizes display: "block math" written inline. */
+ math.tml-display {
+  display: block;
+  width: 100%;
+}
+
+*.mathcal {
+  /* NotoSans */
+  font-feature-settings: 'ss01';
+}
+
+math .mathscr {
+  font-family: "Temml";
+}
+
+mo.tml-prime {
+  font-family: Temml;
+}
+
+/* Cramped superscripts in WebKit */
+mfrac > :nth-child(2),
+msqrt,
+mover > :first-child {
+  math-shift: compact
+}
+
+.menclose {
+  display: inline-block;
+  position: relative;
+  padding: 0.5ex 0ex;
+}
+.tml-cancelto {
+  display: inline-block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 0.5ex 0ex;
+  background-color: currentColor;
+  /* Use the SVG as an alpha mask (painted by background-color) */
+  -webkit-mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'><defs><marker id='a' markerHeight='5' markerUnits='strokeWidth' markerWidth='7' orient='auto' refX='7' refY='2.5'><path fill='black' d='m0 0 7 2.5L0 5z'/></marker></defs><line x2='100%25' y1='100%25' stroke='black' stroke-width='.06em' marker-end='url(%23a)' vector-effect='non-scaling-stroke'/></svg>");
+          mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'><defs><marker id='a' markerHeight='5' markerUnits='strokeWidth' markerWidth='7' orient='auto' refX='7' refY='2.5'><path fill='black' d='m0 0 7 2.5L0 5z'/></marker></defs><line x2='100%25' y1='100%25' stroke='black' stroke-width='.06em' marker-end='url(%23a)' vector-effect='non-scaling-stroke'/></svg>");
+  -webkit-mask-repeat: no-repeat;
+          mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+          mask-size: 100% 100%;
+  -webkit-mask-position: 0 0;
+          mask-position: 0 0;
+}
+
+@supports (-moz-appearance: none) {
+  /* \vec w/o italic correction for Firefox */
+  .tml-vec {
+    transform: scale(0.75)
+  }
+  /* Fix \cancelto in Firefox */
+  .ff-narrow {
+    width: 0em;
+  }
+  .ff-nudge-left {
+    margin-left: -0.2em;
+  }
+  /* Squash hidden mrows in \bordermatrix. Messes with centering, but necessary to squash. */
+  .ff-squash mtd {
+    display: block;
+    height: 0;
+  }
+}
+
+@supports (not (-moz-appearance: none)) {
+  /* Chromium and WebKit */
+  /* prime vertical alignment */
+  mo.tml-prime {
+    font-family: Temml;
+  }
+  /* Italic correction on superscripts */
+  .tml-sml-pad {
+    padding-left: 0.05em;
+  }
+  .tml-med-pad {
+    padding-left: 0.10em;
+  }
+  .tml-lrg-pad {
+    padding-left: 0.15em;
+  }
+}
+
+@supports (-webkit-backdrop-filter: blur(1px)) {
+  /* WebKit vertical & italic correction on accents */
+  .wbk-acc {
+    /* lower by x-height distance */
+    transform: translate(0em, 0.431em);
+  }
+  .wbk-sml {
+    transform: translate(0.07em, 0);
+  }
+  .wbk-sml-acc {
+    transform: translate(0.07em, 0.431em);
+  }
+  .wbk-sml-vec {
+    transform: scale(0.75) translate(0.07em, 0);
+  }
+  .wbk-med {
+    transform: translate(0.14em, 0);
+  }
+  .wbk-med-acc {
+    transform: translate(0.14em, 0.431em);
+  }
+  .wbk-med-vec {
+    transform: scale(0.75) translate(0.14em, 0);
+  }
+  .wbk-lrg {
+    transform: translate(0.21em, 0);
+  }
+  .wbk-lrg-acc {
+    transform: translate(0.21em, 0.431em);
+  }
+  .wbk-lrg-vec {
+    transform: scale(0.75) translate(0.21em, 0);
+  }
+}
+
+/* \cancel & \phase use background images. Get them to print. */
+menclose {
+  -webkit-print-color-adjust: exact;  /* Chrome & Edge */
+          print-color-adjust: exact;
+}
+
+/* Array cell justification in Firefox & WebKit */
+.tml-right {
+  text-align: right;
+}
+.tml-left {
+  text-align: left;
+}
+
+/* For CD labels that grow to the left in Firefox and WebKit */
+.tml-shift-left { margin-left:-200% }
+
+/* Styles for Chromium only */
+@supports (not (-webkit-backdrop-filter: blur(1px))) and (not (-moz-appearance: none)) {
+  /* Italic correction on accents */
+  .chr-sml {
+    transform: translate(0.07em, 0)
+  }
+  .chr-sml-vec {
+    transform: scale(0.75) translate(0.07em, 0)
+  }
+  .chr-med {
+    transform: translate(0.14em, 0)
+  }
+  .chr-med-vec {
+    transform: scale(0.75) translate(0.14em, 0)
+  }
+  .chr-lrg {
+    transform: translate(0.21em, 0)
+  }
+  .chr-lrg-vec {
+    transform: scale(0.75) translate(0.21em, 0)
+  }
+
+  /* For CD labels that grow to the left */
+  .tml-shift-left { margin-left:-100% }
+
+  /* MathML Core & Chromium do not support the MathML 3.0 element <menclose> attributes. */
+  /* So use styles. */
+  menclose {
+    position: relative;
+    padding: 0.5ex 0ex;
+  }
+  
+    .tml-overline {
+    padding: 0.1em 0 0 0;
+    border-top: 0.065em solid;
+  }
+
+  .tml-underline {
+    padding: 0 0 0.1em 0;
+    border-bottom: 0.065em solid;
+  }
+
+  .tml-cancel {
+    display: inline-block;
+    position: absolute;
+    left: 0.5px;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: currentColor;
+  }
+  .upstrike {
+    clip-path: polygon(0.05em 100%, 0em calc(100% - 0.05em), calc(100% - 0.05em) 0em, 100% 0.05em);
+  }
+  .downstrike {
+    clip-path: polygon(0em 0.05em, 0.05em 0em, 100% calc(100% - 0.05em), calc(100% - 0.05em) 100%);
+  }
+  .sout {
+    clip-path: polygon(0em calc(55% + 0.0333em), 0em calc(55% - 0.0333em), 100% calc(55% - 0.0333em), 100% calc(55% + 0.0333em));
+  }
+  .tml-xcancel {
+    clip-path: polygon(0.05em 0em, 0em 0.05em, calc(50% - 0.05em) 50%, 0em calc(100% - 0.05em), 0.05em 100%, 50% calc(50% + 0.05em), calc(100% - 0.05em) 100%, 100% calc(100% - 0.05em), calc(50% + 0.05em) 50%, 100% 0.05em, calc(100% - 0.05em) 0%, 50% calc(50% - 0.05em));
+  }
+
+  .longdiv-top {
+    border-top: 0.067em solid;
+    padding: 0.1em 0.2em 0.2em 0.433em;
+  }
+  .longdiv-arc {
+    position: absolute;
+    top: 0;
+    bottom: 0.1em;
+    left: -0.4em;
+    width: 0.7em;
+    border: 0.067em solid;
+    transform: translateY(-0.067em);
+    border-radius: 70%;
+    clip-path: inset(0 0 0 0.4em);
+    box-sizing: border-box;}
+    .menclose {display: inline-block;
+    text-align: left;
+    position: relative;
+  }
+  
+  .phasor-bottom {
+    border-bottom: 0.067em solid;
+    padding: 0.2em 0.2em 0.1em 0.6em;
+  }
+  .phasor-angle {
+    display: inline-block;
+    position: absolute;
+    left: 0.5px;
+    bottom: -0.04em;
+    height: 100%;
+    aspect-ratio: 0.5;
+    background-color: currentColor;
+    clip-path: polygon(0.05em 100%, 0em calc(100% - 0.05em), calc(100% - 0.05em) 0em, 100% 0.05em);
+  }
+
+  .tml-fbox {
+    padding: 3pt;
+    border: 1px solid;
+  }
+
+  .circle-pad {
+    padding: 0.267em;
+  }
+  .textcircle {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    border: 0.067em solid;
+    border-radius: 50%;
+   }
+
+   .actuarial {
+    padding: 0.03889em 0.03889em 0 0.03889em;
+    border-width: 0.08em 0.08em 0em 0em;
+    border-style: solid;
+    margin-right: 0.03889em;
+   }
+
+   /* Stretch \widetilde */
+  .tml-tilde-2 {
+    transform: scale(2.0, 1.1)
+  }
+  .tml-tilde-3 {
+    transform: scale(3.0, 1.1)
+  }
+  .tml-tilde-4 {
+    transform: scale(4.0, 1.1)
+  }
+  /* Stretch \widehat */
+  .tml-hat-1 {
+    transform: scale(1.9, 1.0)
+  }
+  .tml-hat-2 {
+    transform: scale(3.9, 1.0)
+  }
+  .tml-hat-3 {
+    transform: scale(5.8, 1.0)
+  }
+  .tml-hat-4 {
+    transform: scale(7.8, 1.0)
+  }
+  
+  /* set array cell justification */
+  .tml-right {
+    text-align: -webkit-right;
+  }
+  .tml-left {
+    text-align: -webkit-left;
+  }
+}
+
+.special-fraction {
+  font-family: 'STIX TWO', 'Times New Roman', Times, Tinos, serif;
+}
+
+/* flex-wrap for line-breaking in Chromium */
+math {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+math > mrow {
+  padding: 0.5ex 0ex;
+}
+
+/* Default mtd top padding is 0.5ex per MathML-Core and user-agent CSS */
+/* We adjust for jot and small */
+mtable.tml-jot > mtr > mtd {
+  padding-top: 0.7ex;
+  padding-bottom: 0.7ex;
+}
+mtable.tml-small mtd {
+  padding-top: 0.35ex;
+  padding-bottom: 0.35ex;
+}
+
+/* Firefox */
+@-moz-document url-prefix() {
+  /* Avoid flex-wrap */
+  math { display: inline; }
+  math > mrow { padding: 0 }
+  /* Adjust Firefox spacing between array rows */
+  mtd, mtable.tml-small mtd { padding-top: 0; padding-bottom: 0; }
+  mtable.tml-jot > mtr > mtd { padding-top: 0.2ex; padding-bottom: 0.2ex; }
+}
+
+/* AMS environment auto-numbering via CSS counter. */
+.tml-eqn::before {
+  counter-increment: tmlEqnNo;
+  content: "(" counter(tmlEqnNo) ")";
+}
+
+body {
+  counter-reset: tmlEqnNo;
+}
+
+/* Math (src/math.js). Temml's own rules come before this file (src/themes/math-css.js). MathML takes its colour from the text around it, so every theme and mode works. */
+.am-math-block { display: block; max-width: 100%; overflow-x: auto; margin: 10px 0; }
+/* A marked $$ block is dir="ltr", but the note chip inside it is the reader's text and follows the page. */
+html[dir="rtl"] .am-math-block .am-mark-note { direction: rtl; }
+/* Inline formulas wrap at relations and operators (Chromium, wrap: "tex"); one part that cannot break scrolls inside its box and never widens the panel. */
+math:not(.tml-display) { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+/* A formula that Temml could not read: the TeX as written, in the error colour. */
+.am-math-error {
+  font-family: var(--font-mono); font-size: 0.9em; color: var(--err); background: var(--err-bg);
+  padding: 1px 5px; border-radius: 4px; white-space: pre-wrap; overflow-wrap: anywhere;
+}
+
+
 /* Charts (src/components/chart.js). Only a page with a chart carries this file, the way only a page with math carries the math styles.
    Series colors are the diagram tokens --series-1 to --series-6 (docs/reference.md, "Diagram tokens"): a theme that sets one wins, and
    the fallbacks are the fixed palette below (Tableau 10 style), a set for light and a set for dark. Bars carry their value, the legend names
@@ -1089,39 +1475,73 @@ html[data-theme="paper"] .am-md table { font-family: var(--font-sans); }
 <a href="https://github.com/QingYunA/answer-me-with-html/releases" target="_blank" rel="noopener">查看更新内容</a>
 </div>
 <main class="am-doc">
-<header class="am-head"><p class="am-colophon">Generated by <a href="https://github.com/QingYunA/answer-me-with-html" target="_blank" rel="noopener">Answer me with HTML</a> 0.5.11 · 2026-12-08 15:06 · <a href="https://github.com/QingYunA/answer-me-with-html" target="_blank" rel="noopener">★ Star on GitHub</a></p><h1>TableLM：把知识写进表的语言模型</h1><p class="am-sub">从零开始的原理讲解与 A100 实验汇报</p><div class="am-intro am-md"><div class="am-md"><p>结论：冻结的稀疏表能降低交叉熵，但收益随训练变长而收窄。
+<header class="am-head"><p class="am-colophon">Generated by <a href="https://github.com/QingYunA/answer-me-with-html" target="_blank" rel="noopener">Answer me with HTML</a> 0.5.11 · 2026-12-08 15:17 · <a href="https://github.com/QingYunA/answer-me-with-html" target="_blank" rel="noopener">★ Star on GitHub</a></p><h1>TableLM：把知识写进表的语言模型</h1><p class="am-sub">从零开始的原理讲解与 A100 实验汇报</p><div class="am-intro am-md"><div class="am-md"><p>结论：冻结的稀疏表能降低交叉熵，但收益随训练变长而收窄。
 这张页面先讲清原理，再逐个拆解六组实验。</p>
 </div></div></header>
 <div class="am-doc-layout am-doc-layout--rail-end">
-<nav class="am-toc" aria-label="目录" data-side="end" data-flow="in"><details class="am-outline"><summary aria-label="目录"><span class="am-ticks" aria-hidden="true"><i class="am-tick" data-id="A" data-title="A · 开场：先给结论"></i><i class="am-tick" data-id="B" data-title="B · 背景：知识放在哪里"></i><i class="am-tick" data-id="C" data-title="C · 原理一：把语料编译成表"></i><i class="am-tick" data-id="D" data-title="D · 原理二：一次查表发生了什么"></i><i class="am-tick" data-id="E" data-title="E · 原理三：网络怎么用这些候选"></i><i class="am-tick" data-id="F" data-title="F · 实验设置：怎么保证对比公平"></i><i class="am-tick" data-id="G" data-title="G · 实验一：表的收益有多大"></i><i class="am-tick" data-id="H" data-title="H · 实验二：哪些通道在干活"></i><i class="am-tick" data-id="I" data-title="I · 实验三：能不能删掉冗余通道"></i><i class="am-tick" data-id="J" data-title="J · 实验四：表能缩多小"></i><i class="am-tick" data-id="K" data-title="K · 实验五：小模型上表更值钱吗"></i><i class="am-tick" data-id="L" data-title="L · 实验六：免训练知识编辑"></i><i class="am-tick" data-id="M" data-title="M · 工程：让 A100 稳定跑满 24 小时"></i><i class="am-tick" data-id="N" data-title="N · 下一步"></i></span></summary><ol class="am-outline-list"><li><a href="#panel-A">A · 开场：先给结论</a></li><li><a href="#panel-B">B · 背景：知识放在哪里</a></li><li><a href="#panel-C">C · 原理一：把语料编译成表</a></li><li><a href="#panel-D">D · 原理二：一次查表发生了什么</a></li><li><a href="#panel-E">E · 原理三：网络怎么用这些候选</a></li><li><a href="#panel-F">F · 实验设置：怎么保证对比公平</a></li><li><a href="#panel-G">G · 实验一：表的收益有多大</a></li><li><a href="#panel-H">H · 实验二：哪些通道在干活</a></li><li><a href="#panel-I">I · 实验三：能不能删掉冗余通道</a></li><li><a href="#panel-J">J · 实验四：表能缩多小</a></li><li><a href="#panel-K">K · 实验五：小模型上表更值钱吗</a></li><li><a href="#panel-L">L · 实验六：免训练知识编辑</a></li><li><a href="#panel-M">M · 工程：让 A100 稳定跑满 24 小时</a></li><li><a href="#panel-N">N · 下一步</a></li></ol></details></nav>
+<nav class="am-toc" aria-label="目录" data-side="end" data-flow="in"><details class="am-outline"><summary aria-label="目录"><span class="am-ticks" aria-hidden="true"><i class="am-tick" data-id="A" data-title="A · 开场：三句话结论"></i><i class="am-tick" data-id="B" data-title="B · 背景：语言模型的知识放在哪"></i><i class="am-tick" data-id="C" data-title="C · 原理一：把语料编译成表"></i><i class="am-tick" data-id="D" data-title="D · 原理二：一次查表发生了什么"></i><i class="am-tick" data-id="E" data-title="E · 原理三：网络怎么用这些候选"></i><i class="am-tick" data-id="F" data-title="F · 实验设置：怎么保证对比公平"></i><i class="am-tick" data-id="G" data-title="G · 实验一：表的收益有多大"></i><i class="am-tick" data-id="H" data-title="H · 实验二：哪些通道在干活"></i><i class="am-tick" data-id="I" data-title="I · 实验三：能不能删掉冗余通道"></i><i class="am-tick" data-id="J" data-title="J · 实验四：表能缩多小"></i><i class="am-tick" data-id="K" data-title="K · 实验五：小模型上表更值钱吗"></i><i class="am-tick" data-id="L" data-title="L · 实验六：免训练知识编辑"></i><i class="am-tick" data-id="M" data-title="M · 工程：让 A100 稳定跑满 24 小时"></i><i class="am-tick" data-id="N" data-title="N · 下一步"></i></span></summary><ol class="am-outline-list"><li><a href="#panel-A">A · 开场：三句话结论</a></li><li><a href="#panel-B">B · 背景：语言模型的知识放在哪</a></li><li><a href="#panel-C">C · 原理一：把语料编译成表</a></li><li><a href="#panel-D">D · 原理二：一次查表发生了什么</a></li><li><a href="#panel-E">E · 原理三：网络怎么用这些候选</a></li><li><a href="#panel-F">F · 实验设置：怎么保证对比公平</a></li><li><a href="#panel-G">G · 实验一：表的收益有多大</a></li><li><a href="#panel-H">H · 实验二：哪些通道在干活</a></li><li><a href="#panel-I">I · 实验三：能不能删掉冗余通道</a></li><li><a href="#panel-J">J · 实验四：表能缩多小</a></li><li><a href="#panel-K">K · 实验五：小模型上表更值钱吗</a></li><li><a href="#panel-L">L · 实验六：免训练知识编辑</a></li><li><a href="#panel-M">M · 工程：让 A100 稳定跑满 24 小时</a></li><li><a href="#panel-N">N · 下一步</a></li></ol></details></nav>
 <div class="am-doc-body">
 <section class="am-panel" id="panel-A">
-<header class="am-panel-head"><span class="am-panel-id">A</span><h2>开场：先给结论</h2></header>
-<div class="am-panel-body"><div class="am-callout am-callout--ok" role="note"><div class="am-callout-title">三句话总结</div><div class="am-callout-body am-md"><p>一、有表模型在 200M / 1B / 2B / 4B 四个规模点上都优于无表基线，差距 0.0305 → 0.0088 bpb。
+<header class="am-panel-head"><span class="am-panel-id">A</span><h2>开场：三句话结论</h2></header>
+<div class="am-panel-body"><div class="am-callout am-callout--ok" role="note"><div class="am-callout-title">核心结果</div><div class="am-callout-body am-md"><p>一、有表模型在 200M / 1B / 2B / 4B 四个规模点上都优于无表基线，差距 0.0305 → 0.0088 bpb。
 二、18 个通道里，4 个语义通道完全冗余，删掉只差 0.0003 bpb。
 三、模型越小，表的相对收益越大：23.5M 上是 2.8%，103M 上是 1.5%。</p>
 </div></div></div>
 </section>
 <section class="am-panel" id="panel-B">
-<header class="am-panel-head"><span class="am-panel-id">B</span><h2>背景：知识放在哪里</h2></header>
-<div class="am-panel-body"><div class="am-md"><p>常规语言模型把知识压进参数。参数不透明，改一条事实要重新训练。
-论文提出另一种分工：把统计知识外置成静态表，网络只学“怎么用表”。</p>
-</div>
-<figure class="am-codeblock"><figcaption class="am-code-head"><span class="am-code-title"></span><span class="am-code-lang">table</span><button class="am-code-copy" type="button" data-am="copy-code" data-done="已复制 ✓">复制</button></figcaption><pre class="am-code"><code data-lang="table"><span class="am-ln">| 维度 | 常规模型 | 权重即代码（本工作） |</span><span class="am-ln">| --- | --- | --- |</span><span class="am-ln">| 知识载体 | 全部参数 | 冻结稀疏表 + 少量参数 |</span><span class="am-ln">| 更新方式 | 梯度训练 | 直接改表，零梯度 |</span><span class="am-ln">| 存储弹性 | 固定 | 表可截断或扩容 |</span><span class="am-ln">| 训练成本 | 全量参数参与 | 表不参与反向传播 |</span></code></pre></figure>
-<div class="am-md"><p>这个分工带来三个卖点：省训练算力、可热替换知识、表可后验缩放。
-下面三节解释它怎么实现。</p>
+<header class="am-panel-head"><span class="am-panel-id">B</span><h2>背景：语言模型的知识放在哪</h2></header>
+<div class="am-panel-body"><div class="am-md"><p>训练一个语言模型，本质是把语料里的统计规律压缩进参数。
+知识因此变得不可直接查看、也不能单独替换：想改一条事实，只能再训练。</p>
+<p>论文提出另一种分工。把统计知识外置成静态表，网络只学「怎么使用表」。</p>
+<div class="am-table-wrap"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>常规模型</th>
+<th>权重即代码（本工作）</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>知识载体</td>
+<td>全部参数</td>
+<td>冻结稀疏表 + 少量参数</td>
+</tr>
+<tr>
+<td>更新方式</td>
+<td>梯度训练</td>
+<td>直接改表，零梯度</td>
+</tr>
+<tr>
+<td>存储弹性</td>
+<td>固定</td>
+<td>表可截断或扩容</td>
+</tr>
+<tr>
+<td>训练成本</td>
+<td>全量参数参与反向传播</td>
+<td>表不参与反向传播</td>
+</tr>
+<tr>
+<td>可解释性</td>
+<td>低</td>
+<td>每个通道有独立权重</td>
+</tr>
+</tbody></table></div>
+<p>三个卖点由此而来：省训练算力、可热替换知识、表可后验缩放。
+下面三节说明它怎么实现。</p>
 </div></div>
 </section>
 <section class="am-panel" id="panel-C">
 <header class="am-panel-head"><span class="am-panel-id">C</span><h2>原理一：把语料编译成表</h2></header>
-<div class="am-panel-body"><figure class="am-diagram am-flow"><svg viewBox="0 0 260 635" width="260" height="635" role="img" aria-label="流程图：语料 P(D)、编译器、冻结表 T、查表、门控、Transformer、网络 logits、融合 logits" xmlns="http://www.w3.org/2000/svg"><defs><marker id="am1-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="am-arrow" d="M0,0 L10,5 L0,10 z"/></marker></defs><g></g><g><g data-step="0"><path class="am-edge" d="M76.7,49 L76.7,65 Q76.7,81 76.7,97 L76.7,113" marker-end="url(#am1-arrow)"/><g class="am-edge-label"><rect x="19.8" y="72" width="113.7" height="18" rx="3"/><text x="76.7" y="81" text-anchor="middle" dominant-baseline="central">统计 n-gram 与共现</text></g></g><g data-step="1"><path class="am-edge" d="M76.7,148 L76.7,164 Q76.7,180 76.7,196 L76.7,212" marker-end="url(#am1-arrow)"/><g class="am-edge-label"><rect x="42.1" y="171" width="69.1" height="18" rx="3"/><text x="76.7" y="180" text-anchor="middle" dominant-baseline="central">约 1.15 GB</text></g></g><g data-step="2"><path class="am-edge" d="M76.7,261 L76.7,277 Q76.7,293 76.7,309 L76.7,325" marker-end="url(#am1-arrow)"/><g class="am-edge-label"><rect x="15" y="284" width="123.4" height="18" rx="3"/><text x="76.7" y="293" text-anchor="middle" dominant-baseline="central">每个位置取候选 token</text></g></g><g data-step="3"><path class="am-edge" d="M76.7,360 L76.7,376 Q76.7,392 76.7,408 L76.7,424" marker-end="url(#am1-arrow)"/><g class="am-edge-label"><rect x="31.4" y="383" width="90.5" height="18" rx="3"/><text x="76.7" y="392" text-anchor="middle" dominant-baseline="central">决定信哪个通道</text></g></g><g data-step="4"><path class="am-edge" d="M195.2,360 L195.2,376 Q195.2,392 195.2,408 L195.2,424" marker-end="url(#am1-arrow)"/></g><g data-step="5"><path class="am-edge" d="M76.7,459 L76.7,470.5 Q76.7,482 93.5,493.5 L110.4,505" marker-end="url(#am1-arrow)"/></g><g data-step="6"><path class="am-edge" d="M195.2,459 L195.2,470.5 Q195.2,482 178.4,493.5 L161.6,505" marker-end="url(#am1-arrow)"/></g><g data-step="7"><path class="am-edge" d="M136,540 L136,551.5 Q136,563 136,574.5 L136,586" marker-end="url(#am1-arrow)"/></g></g><g><g class="am-node am-node--rect" data-key="语料 P(D)" data-step="0"><rect class="am-node-shape" x="33.6" y="14" width="86.2" height="35" rx="3"/><text x="76.7" y="31.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">语料 P(D)</text></g><g class="am-node am-node--rect" data-key="编译器" data-step="0"><rect class="am-node-shape" x="43.2" y="113" width="67" height="35" rx="3"/><text x="76.7" y="130.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">编译器</text></g><g class="am-node am-node--db" data-key="冻结表 T" data-step="1"><path class="am-node-shape" d="M36.8,219 A39.9,7 0 0 1 116.6,219 V254 A39.9,7 0 0 1 36.8,254 Z"/><path class="am-node-shape" d="M36.8,219 A39.9,7 0 0 0 116.6,219"/><text x="76.7" y="240.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">冻结表 T</text></g><g class="am-node am-node--rect" data-key="查表" data-step="2"><rect class="am-node-shape" x="44.7" y="325" width="64" height="35" rx="3"/><text x="76.7" y="342.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">查表</text></g><g class="am-node am-node--rect" data-key="门控" data-step="3"><rect class="am-node-shape" x="44.7" y="424" width="64" height="35" rx="3"/><text x="76.7" y="441.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">门控</text></g><g class="am-node am-node--rect" data-key="Transformer" data-step="4"><rect class="am-node-shape" x="144.7" y="325" width="101.1" height="35" rx="3"/><text x="195.2" y="342.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">Transformer</text></g><g class="am-node am-node--rect" data-key="网络 logits" data-step="4"><rect class="am-node-shape" x="149.1" y="424" width="92.2" height="35" rx="3"/><text x="195.2" y="441.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">网络 logits</text></g><g class="am-node am-node--rect" data-key="融合 logits" data-step="5"><rect class="am-node-shape" x="89.8" y="505" width="92.2" height="35" rx="3"/><text x="136" y="522.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">融合 logits</text></g><g class="am-node am-node--rect" data-key="预测下一个 token" data-step="7"><rect class="am-node-shape" x="70.9" y="586" width="130.2" height="35" rx="3"/><text x="136" y="603.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">预测下一个 token</text></g></g></svg></figure>
-<div class="am-md"><p>编译器只做统计，不做梯度下降。
-它把 1B tokens 的语料压成 18 个通道的稀疏哈希表，编译一次约 25 分钟。</p>
+<div class="am-panel-body"><figure class="am-diagram am-flow"><svg viewBox="0 0 260 635" width="260" height="635" role="img" aria-label="流程图：语料 P(D)、统计器、冻结表 T、查表、门控、Transformer、网络 logits、融合 logits" xmlns="http://www.w3.org/2000/svg"><defs><marker id="am1-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="am-arrow" d="M0,0 L10,5 L0,10 z"/></marker></defs><g></g><g><g data-step="0"><path class="am-edge" d="M76.7,49 L76.7,65 Q76.7,81 76.7,97 L76.7,113" marker-end="url(#am1-arrow)"/><g class="am-edge-label"><rect x="25.6" y="72" width="102.2" height="18" rx="3"/><text x="76.7" y="81" text-anchor="middle" dominant-baseline="central">数 n-gram 与共现</text></g></g><g data-step="1"><path class="am-edge" d="M76.7,148 L76.7,164 Q76.7,180 76.7,196 L76.7,212" marker-end="url(#am1-arrow)"/><g class="am-edge-label"><rect x="42.1" y="171" width="69.1" height="18" rx="3"/><text x="76.7" y="180" text-anchor="middle" dominant-baseline="central">约 1.15 GB</text></g></g><g data-step="2"><path class="am-edge" d="M76.7,261 L76.7,277 Q76.7,293 76.7,309 L76.7,325" marker-end="url(#am1-arrow)"/><g class="am-edge-label"><rect x="15" y="284" width="123.4" height="18" rx="3"/><text x="76.7" y="293" text-anchor="middle" dominant-baseline="central">每个位置取候选 token</text></g></g><g data-step="3"><path class="am-edge" d="M76.7,360 L76.7,376 Q76.7,392 76.7,408 L76.7,424" marker-end="url(#am1-arrow)"/><g class="am-edge-label"><rect x="31.4" y="383" width="90.5" height="18" rx="3"/><text x="76.7" y="392" text-anchor="middle" dominant-baseline="central">决定信哪个通道</text></g></g><g data-step="4"><path class="am-edge" d="M195.2,360 L195.2,376 Q195.2,392 195.2,408 L195.2,424" marker-end="url(#am1-arrow)"/></g><g data-step="5"><path class="am-edge" d="M76.7,459 L76.7,470.5 Q76.7,482 93.5,493.5 L110.4,505" marker-end="url(#am1-arrow)"/></g><g data-step="6"><path class="am-edge" d="M195.2,459 L195.2,470.5 Q195.2,482 178.4,493.5 L161.6,505" marker-end="url(#am1-arrow)"/></g><g data-step="7"><path class="am-edge" d="M136,540 L136,551.5 Q136,563 136,574.5 L136,586" marker-end="url(#am1-arrow)"/></g></g><g><g class="am-node am-node--rect" data-key="语料 P(D)" data-step="0"><rect class="am-node-shape" x="33.6" y="14" width="86.2" height="35" rx="3"/><text x="76.7" y="31.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">语料 P(D)</text></g><g class="am-node am-node--rect" data-key="统计器" data-step="0"><rect class="am-node-shape" x="43.2" y="113" width="67" height="35" rx="3"/><text x="76.7" y="130.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">统计器</text></g><g class="am-node am-node--db" data-key="冻结表 T" data-step="1"><path class="am-node-shape" d="M36.8,219 A39.9,7 0 0 1 116.6,219 V254 A39.9,7 0 0 1 36.8,254 Z"/><path class="am-node-shape" d="M36.8,219 A39.9,7 0 0 0 116.6,219"/><text x="76.7" y="240.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">冻结表 T</text></g><g class="am-node am-node--rect" data-key="查表" data-step="2"><rect class="am-node-shape" x="44.7" y="325" width="64" height="35" rx="3"/><text x="76.7" y="342.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">查表</text></g><g class="am-node am-node--rect" data-key="门控" data-step="3"><rect class="am-node-shape" x="44.7" y="424" width="64" height="35" rx="3"/><text x="76.7" y="441.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">门控</text></g><g class="am-node am-node--rect" data-key="Transformer" data-step="4"><rect class="am-node-shape" x="144.7" y="325" width="101.1" height="35" rx="3"/><text x="195.2" y="342.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">Transformer</text></g><g class="am-node am-node--rect" data-key="网络 logits" data-step="4"><rect class="am-node-shape" x="149.1" y="424" width="92.2" height="35" rx="3"/><text x="195.2" y="441.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">网络 logits</text></g><g class="am-node am-node--rect" data-key="融合 logits" data-step="5"><rect class="am-node-shape" x="89.8" y="505" width="92.2" height="35" rx="3"/><text x="136" y="522.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">融合 logits</text></g><g class="am-node am-node--rect" data-key="预测下一个 token" data-step="7"><rect class="am-node-shape" x="70.9" y="586" width="130.2" height="35" rx="3"/><text x="136" y="603.5" text-anchor="middle" dominant-baseline="central" class="am-node-text">预测下一个 token</text></g></g></svg></figure>
+<div class="am-md"><p>统计器只做计数，不做梯度下降。
+它把 1B tokens 的语料压成 18 个通道的稀疏哈希表；一次编译约 25 分钟。
+编译完成后表就冻结，训练期间不再变化。</p>
 </div></div>
 </section>
 <section class="am-panel" id="panel-D">
 <header class="am-panel-head"><span class="am-panel-id">D</span><h2>原理二：一次查表发生了什么</h2></header>
-<div class="am-panel-body"><p style="opacity:.75;margin:0 0 6px">一次查询会按 4 路探测依次检查桶，命中即取回候选 token 与分数。</p>
+<div class="am-panel-body"><p style="opacity:.75;margin:0 0 6px">一次查询按 4 路探测依次检查桶：命中就取回候选 token 与分数，并记一个 hit 标记。</p>
 <div class="probe">
   <span style="--i:0">桶 0</span><span style="--i:1">桶 1</span><span style="--i:2">桶 2</span><span style="--i:3">桶 3</span>
 </div>
@@ -1130,39 +1550,118 @@ html[data-theme="paper"] .am-md table { font-family: var(--font-sans); }
 .probe{display:flex;gap:10px;flex-wrap:wrap;margin:4px 0 0}
 .probe span{padding:8px 16px;border:1px solid #2563eb;border-radius:8px;animation:amProbe 4s infinite;animation-delay:calc(var(--i)*0.45s)}
 </style>
+<figure class="am-diagram am-seq"><svg viewBox="0 0 869 270" width="869" height="270" role="img" aria-label="时序图：上下文、哈希、桶、候选、门控、隐状态" xmlns="http://www.w3.org/2000/svg"><defs><marker id="am2-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="am-arrow" d="M0,0 L10,5 L0,10 z"/></marker></defs><line class="am-lifeline" x1="54" y1="42" x2="54" y2="266"/><g data-key="上下文"><rect class="am-actor" x="12" y="8" width="84" height="34" rx="2"/><text x="54" y="25" text-anchor="middle" dominant-baseline="central" class="am-actor-text" font-weight="600">上下文</text></g><line class="am-lifeline" x1="217.4" y1="42" x2="217.4" y2="266"/><g data-key="哈希"><rect class="am-actor" x="175.4" y="8" width="84" height="34" rx="2"/><text x="217.4" y="25" text-anchor="middle" dominant-baseline="central" class="am-actor-text" font-weight="600">哈希</text></g><line class="am-lifeline" x1="371.5" y1="42" x2="371.5" y2="266"/><g data-key="桶"><rect class="am-actor" x="329.5" y="8" width="84" height="34" rx="2"/><text x="371.5" y="25" text-anchor="middle" dominant-baseline="central" class="am-actor-text" font-weight="600">桶</text></g><line class="am-lifeline" x1="590.6" y1="42" x2="590.6" y2="266"/><g data-key="候选"><rect class="am-actor" x="548.6" y="8" width="84" height="34" rx="2"/><text x="590.6" y="25" text-anchor="middle" dominant-baseline="central" class="am-actor-text" font-weight="600">候选</text></g><line class="am-lifeline" x1="702.6" y1="42" x2="702.6" y2="266"/><g data-key="门控"><rect class="am-actor" x="660.6" y="8" width="84" height="34" rx="2"/><text x="702.6" y="25" text-anchor="middle" dominant-baseline="central" class="am-actor-text" font-weight="600">门控</text></g><line class="am-lifeline" x1="814.6" y1="42" x2="814.6" y2="266"/><g data-key="隐状态"><rect class="am-actor" x="772.6" y="8" width="84" height="34" rx="2"/><text x="814.6" y="25" text-anchor="middle" dominant-baseline="central" class="am-actor-text" font-weight="600">隐状态</text></g><g data-step="0"><text x="135.7" y="70" text-anchor="middle">token + 词元类别 + 概念</text><path class="am-edge" d="M54,80 L215.4,80" marker-end="url(#am2-arrow)"/></g><g data-step="1"><text x="294.5" y="110" text-anchor="middle">算出桶号，做 4 路探测</text><path class="am-edge" d="M217.4,120 L369.5,120" marker-end="url(#am2-arrow)"/></g><g data-step="2"><text x="481.1" y="150" text-anchor="middle">标签匹配则返回候选 token 与分数</text><path class="am-edge" d="M371.5,160 L588.6,160" marker-end="url(#am2-arrow)"/></g><g data-step="3"><text x="646.6" y="190" text-anchor="middle">附带 hit 标记</text><path class="am-edge" d="M590.6,200 L700.6,200" marker-end="url(#am2-arrow)"/></g><g data-step="4"><text x="758.6" y="230" text-anchor="middle">当前状态</text><path class="am-edge" d="M814.6,240 L704.6,240" marker-end="url(#am2-arrow)"/></g></svg></figure>
 <div class="am-md"><p>每个桶存 32 位标签，以及候选 token 列表和对应分数。
-查表把当前上下文（token、词元类别、概念）哈希成桶号，四路探测命中就返回候选。
-命中位置会记一个 hit 标记，供门控使用。</p>
+标签不匹配就换下一个探测位置；四路都不匹配就算未命中。
+命中位置记一个 hit 标记，门控据此决定是否采信这个通道。</p>
 </div></div>
 </section>
 <section class="am-panel" id="panel-E">
 <header class="am-panel-head"><span class="am-panel-id">E</span><h2>原理三：网络怎么用这些候选</h2></header>
-<div class="am-panel-body"><div class="am-md"><p>候选不是直接拼进输入的。网络为每个通道算一个权重，再把加权分数加到输出 logits 上。
-这个机制叫门控融合，18 个通道各有一个权重。</p>
+<div class="am-panel-body"><div class="am-md"><p>候选不会直接拼进输入。网络为每个通道算一个权重，把加权分数加到输出 logits 上。</p>
+<div class="am-math-block" dir="ltr"><math dir="ltr" data-am-tex="$$ \ell_t = \ell^{\text{net}}_t + \sum_{c=1}^{18} g_{t,c} \cdot s_{t,c} $$" display="block" class="tml-display" style="display:block math;"><mrow><msub><mi>ℓ</mi><mi>t</mi></msub><mo>=</mo><msubsup><mi>ℓ</mi><mi>t</mi><mtext>net</mtext></msubsup><mo>+</mo><mrow><munderover><mo movablelimits="false">∑</mo><mrow><mi>c</mi><mo>=</mo><mn>1</mn></mrow><mn>18</mn></munderover></mrow><msub><mi>g</mi><mrow><mi>t</mi><mo separator="true">,</mo><mi>c</mi></mrow></msub><mo>⋅</mo><msub><mi>s</mi><mrow><mi>t</mi><mo separator="true">,</mo><mi>c</mi></mrow></msub></mrow></math></div>
+<p>其中 <math dir="ltr" data-am-tex="$\ell^{\text{net}}$"><msup><mi>ℓ</mi><mtext>net</mtext></msup></math> 是 Transformer 的输出，<math dir="ltr" data-am-tex="$g_{t,c}$"><msub><mi>g</mi><mrow><mi>t</mi><mo separator="true">,</mo><mi>c</mi></mrow></msub></math> 是门控权重，<math dir="ltr" data-am-tex="$s_{t,c}$"><msub><mi>s</mi><mrow><mi>t</mi><mo separator="true">,</mo><mi>c</mi></mrow></msub></math> 是通道分数。
+训练时只有网络参数更新，表始终冻结。</p>
 </div>
-<dl class="am-kv" style="--kv-cols: 2"><div class="am-kv-cell"><dt>通道分组</dt><dd>5 个 n-gram、3 个 skip-gram、2 个语义、2 个词元概念、2 个规则槽、4 个动态</dd></div><div class="am-kv-cell"><dt>门控输入</dt><dd>当前隐状态 + 命中标记</dd></div><div class="am-kv-cell"><dt>输出</dt><dd>每个通道一个标量权重，乘到候选分数上</dd></div><div class="am-kv-cell"><dt>训练</dt><dd>只有网络参数更新，表始终冻结</dd></div></dl></div>
+<dl class="am-kv" style="--kv-cols: 2"><div class="am-kv-cell"><dt>通道分组</dt><dd>5 个 n-gram、3 个 skip-gram、2 个语义、2 个词元概念、2 个规则槽、4 个动态</dd></div><div class="am-kv-cell"><dt>门控输入</dt><dd>当前隐状态 + 命中标记</dd></div><div class="am-kv-cell"><dt>门控输出</dt><dd>每个通道一个标量权重</dd></div><div class="am-kv-cell"><dt>训练目标</dt><dd>只有网络参数参与反向传播</dd></div></dl></div>
 </section>
 <section class="am-panel" id="panel-F">
 <header class="am-panel-head"><span class="am-panel-id">F</span><h2>实验设置：怎么保证对比公平</h2></header>
-<div class="am-panel-body"><dl class="am-kv" style="--kv-cols: 2"><div class="am-kv-cell"><dt>模型</dt><dd>HybridFineWebLM，103M 可训练参数</dd></div><div class="am-kv-cell"><dt>表</dt><dd>1.15 GB，由 1B tokens 编译，零梯度</dd></div><div class="am-kv-cell"><dt>数据</dt><dd>FineWeb-Edu，编译用 shard 0–1，训练从 shard 2 开始（零泄漏）</dd></div><div class="am-kv-cell"><dt>训练</dt><dd>序列 1024，batch 48，梯度累积 4，每步 196608 tokens</dd></div><div class="am-kv-cell"><dt>对照 B</dt><dd>同架构去掉表与门控，MLP 加宽到 d_ff 2144 对齐参数量</dd></div><div class="am-kv-cell"><dt>硬件</dt><dd>Colab A100 40GB，bf16</dd></div></dl>
-<div class="am-md"><p>对照 B 是关键。它和有表模型参数量相同、数据相同、步数相同，只差“有没有表”。</p>
+<div class="am-panel-body"><div class="am-md"><p>对照 B 是这套实验的关键。它去掉表与门控，同时把 MLP 加宽，使参数量与 T 对齐。</p>
+<div class="am-table-wrap"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>T（有表）</th>
+<th>B（无表基线）</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>可训练参数</td>
+<td>103.25M</td>
+<td>103.34M</td>
+</tr>
+<tr>
+<td>表与门控</td>
+<td>有</td>
+<td>无</td>
+</tr>
+<tr>
+<td>MLP 宽度 d_ff</td>
+<td>默认</td>
+<td>加宽到 2144</td>
+</tr>
+<tr>
+<td>数据与步数</td>
+<td>相同</td>
+<td>相同</td>
+</tr>
+<tr>
+<td>优化器与学习率</td>
+<td>相同</td>
+<td>相同</td>
+</tr>
+</tbody></table></div>
+</div>
+<dl class="am-kv" style="--kv-cols: 2"><div class="am-kv-cell"><dt>模型</dt><dd>HybridFineWebLM，103M 可训练参数</dd></div><div class="am-kv-cell"><dt>表</dt><dd>1.15 GB，由 1B tokens 编译，零梯度</dd></div><div class="am-kv-cell"><dt>数据</dt><dd>FineWeb-Edu，编译用 shard 0–1，训练从 shard 2 开始（零泄漏）</dd></div><div class="am-kv-cell"><dt>训练</dt><dd>序列 1024，batch 48，梯度累积 4，每步 196608 tokens</dd></div><div class="am-kv-cell" style="grid-column: span 2"><dt>硬件</dt><dd>Colab A100 40GB，bf16</dd></div></dl>
+<div class="am-md"><p>先说明指标。<strong>bpb</strong> 是每字节交叉熵（bits per byte），越低越好，跨分词器可比。
+<strong>tok-ppl</strong> 是每 token 困惑度，接近 <math dir="ltr" data-am-tex="$2^{\text{bpb} \times 4.5}$"><msup><mn>2</mn><mrow><mtext>bpb</mtext><mo>×</mo><mn>4.5</mn></mrow></msup></math>，只适合同分词器内部比较。</p>
 </div></div>
 </section>
 <section class="am-panel" id="panel-G">
 <header class="am-panel-head"><span class="am-panel-id">G</span><h2>实验一：表的收益有多大</h2></header>
 <div class="am-panel-body"><div class="am-md"><p><strong>问题</strong>：冻结表到底能降多少 bpb？</p>
-<p><strong>做法</strong>：跑 T 与 B 各四个规模点，每点都是从头训练到目标 tokens。</p>
+<p><strong>做法</strong>：跑 T 与 B 各四个规模点，每点都从头训练到目标 tokens。</p>
 </div>
 <figure class="am-diagram am-chart"><svg viewBox="0 0 460 292" width="460" height="292" role="img" aria-label="图表：200M、1B、2B、4B" xmlns="http://www.w3.org/2000/svg"><rect class="am-ch-sw am-ch-s1" x="8" y="10" width="10" height="10" rx="2"/><text class="am-ch-leg" x="24" y="15" dominant-baseline="central">T（有表）</text><rect class="am-ch-sw am-ch-s2" x="98.2" y="10" width="10" height="10" rx="2"/><text class="am-ch-leg" x="114.2" y="15" dominant-baseline="central">B（无表）</text><line class="am-ch-grid" x1="36" y1="258" x2="452" y2="258"/><text class="am-ch-tick" x="30" y="258" text-anchor="end" dominant-baseline="central">0.9</text><line class="am-ch-grid" x1="36" y1="214" x2="452" y2="214"/><text class="am-ch-tick" x="30" y="214" text-anchor="end" dominant-baseline="central">0.95</text><line class="am-ch-grid" x1="36" y1="170" x2="452" y2="170"/><text class="am-ch-tick" x="30" y="170" text-anchor="end" dominant-baseline="central">1</text><line class="am-ch-grid" x1="36" y1="126" x2="452" y2="126"/><text class="am-ch-tick" x="30" y="126" text-anchor="end" dominant-baseline="central">1.05</text><line class="am-ch-grid" x1="36" y1="82" x2="452" y2="82"/><text class="am-ch-tick" x="30" y="82" text-anchor="end" dominant-baseline="central">1.1</text><line class="am-ch-grid" x1="36" y1="38" x2="452" y2="38"/><text class="am-ch-tick" x="30" y="38" text-anchor="end" dominant-baseline="central">1.15</text><g data-step="0" class="am-ch-row"><circle class="am-ch-dot am-ch-s1" cx="88" cy="72.8" r="3.5"/><circle class="am-ch-dot am-ch-s2" cx="88" cy="45.9" r="3.5"/><text class="am-ch-cat" x="88" y="277" text-anchor="middle">200M</text></g><g data-step="1" class="am-ch-row"><path class="am-ch-line am-ch-s1" d="M90.5,75.3 L189.5,175.7"/><path class="am-ch-line am-ch-s2" d="M90.3,48.6 L189.7,162.2"/><circle class="am-ch-dot am-ch-s1" cx="192" cy="178.2" r="3.5"/><circle class="am-ch-dot am-ch-s2" cx="192" cy="164.8" r="3.5"/><text class="am-ch-cat" x="192" y="277" text-anchor="middle">1B</text></g><g data-step="2" class="am-ch-row"><path class="am-ch-line am-ch-s1" d="M195.4,179.1 L292.6,206.9"/><path class="am-ch-line am-ch-s2" d="M195.3,165.9 L292.7,196.9"/><circle class="am-ch-dot am-ch-s1" cx="296" cy="207.8" r="3.5"/><circle class="am-ch-dot am-ch-s2" cx="296" cy="198" r="3.5"/><text class="am-ch-cat" x="296" y="277" text-anchor="middle">2B</text></g><g data-step="3" class="am-ch-row"><path class="am-ch-line am-ch-s1" d="M299.4,208.6 L396.6,229.8"/><path class="am-ch-line am-ch-s2" d="M299.4,198.8 L396.6,222"/><circle class="am-ch-dot am-ch-s1" cx="400" cy="230.5" r="3.5"/><circle class="am-ch-dot am-ch-s2" cx="400" cy="222.8" r="3.5"/><text class="am-ch-cat" x="400" y="277" text-anchor="middle">4B</text></g></svg><details class="am-ch-data"><summary>数据</summary><div class="am-table-wrap"><table><thead><tr><td></td><th scope="col">T（有表）</th><th scope="col">B（无表）</th></tr></thead><tbody><tr><th scope="row">200M</th><td dir="ltr">1.111</td><td dir="ltr">1.141</td></tr><tr><th scope="row">1B</th><td dir="ltr">0.991</td><td dir="ltr">1.006</td></tr><tr><th scope="row">2B</th><td dir="ltr">0.957</td><td dir="ltr">0.968</td></tr><tr><th scope="row">4B</th><td dir="ltr">0.931</td><td dir="ltr">0.94</td></tr></tbody></table></div></details></figure>
-<div class="am-md"><p><strong>结果</strong>：差距 0.0305 → 0.0152 → 0.0112 → 0.0088。</p>
-<p><strong>含义</strong>：两条线都在降，但 B 追得更快。
+<div class="am-md"><div class="am-table-wrap"><table>
+<thead>
+<tr>
+<th>tokens</th>
+<th>T test bpb</th>
+<th>B test bpb</th>
+<th>差距</th>
+<th>相对</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>200M</td>
+<td>1.1105</td>
+<td>1.1410</td>
+<td>0.0305</td>
+<td>2.7%</td>
+</tr>
+<tr>
+<td>1B</td>
+<td>0.9907</td>
+<td>1.0059</td>
+<td>0.0152</td>
+<td>1.5%</td>
+</tr>
+<tr>
+<td>2B</td>
+<td>0.9570</td>
+<td>0.9682</td>
+<td>0.0112</td>
+<td>1.2%</td>
+</tr>
+<tr>
+<td>4B</td>
+<td>0.9312</td>
+<td>0.9400</td>
+<td>0.0088</td>
+<td>0.9%</td>
+</tr>
+</tbody></table></div>
+<p><strong>结果</strong>：四个点 T 都更低，但差距从 0.0305 缩到 0.0088。</p>
+<p><strong>含义</strong>：两条线都在降，B 追得更快。
 表的收益主要在训练早期，那时网络还没学够统计规律。训练越久，网络自己也能拟合，边际收益下降。</p>
 </div></div>
 </section>
 <section class="am-panel" id="panel-H">
 <header class="am-panel-head"><span class="am-panel-id">H</span><h2>实验二：哪些通道在干活</h2></header>
 <div class="am-panel-body"><div class="am-md"><p><strong>问题</strong>：18 个通道里，网络真的用到了几个？</p>
-<p><strong>做法</strong>：在测试集上统计命中位置的门控权重均值。</p>
+<p><strong>做法</strong>：在测试集上统计命中位置的门控权重均值。命中才有权重，未命中记为 0。</p>
 </div>
 <p style="opacity:.75;margin:0 0 8px">把鼠标移到通道名上，看它在 1B 训练后的门控权重。</p>
 <style>
@@ -1181,48 +1680,222 @@ html[data-theme="paper"] .am-md table { font-family: var(--font-sans); }
 <span class="amchip">syn3<b>+0.04</b></span><span class="amchip">dyn_cache<b>+0.02</b></span>
 <span class="amchip bad">dyn_rep<b>−1.56</b></span>
 </div>
-<div class="am-md"><p><strong>结果</strong>：3 到 6 阶 n-gram 权重最高，语义与缓存类接近 0，复读通道为负。</p>
-<p><strong>含义</strong>：网络自己学会了“信高阶 n-gram”。
-复读通道为负说明它在抑制重复，而不是提供信号。</p>
+<div class="am-md"><div class="am-table-wrap"><table>
+<thead>
+<tr>
+<th>通道组</th>
+<th>代表通道</th>
+<th>1B 权重</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>高阶 n-gram</td>
+<td>ng6 / ng5 / ng4</td>
+<td>+2.33 / +2.03 / +1.98</td>
+<td>主力，负责局部搭配</td>
+</tr>
+<tr>
+<td>低阶 n-gram</td>
+<td>ng3 / ng2</td>
+<td>+1.04 / +0.22</td>
+<td>只作补充</td>
+</tr>
+<tr>
+<td>skip-gram</td>
+<td>skip2 / skip3</td>
+<td>+0.58 / +0.54</td>
+<td>跨词搭配</td>
+</tr>
+<tr>
+<td>动态归纳</td>
+<td>dyn_ind3 / dyn_ind2</td>
+<td>+0.53 / +0.45</td>
+<td>复制上下文里的模式</td>
+</tr>
+<tr>
+<td>语义类</td>
+<td>concept_A / syn4 / syn3</td>
+<td>+0.24 / +0.10 / +0.04</td>
+<td>近乎闲置</td>
+</tr>
+<tr>
+<td>复读抑制</td>
+<td>dyn_rep</td>
+<td>−1.56</td>
+<td>负权重，抑制重复</td>
+</tr>
+</tbody></table></div>
+<p><strong>结果</strong>：3 到 6 阶 n-gram 权重最高，语义与缓存类接近 0。</p>
+<p><strong>含义</strong>：网络自己学会了「信高阶 n-gram」。
+复读通道为负说明它在起抑制作用，而不是提供信号。</p>
 </div></div>
 </section>
 <section class="am-panel" id="panel-I">
 <header class="am-panel-head"><span class="am-panel-id">I</span><h2>实验三：能不能删掉冗余通道</h2></header>
 <div class="am-panel-body"><div class="am-md"><p><strong>问题</strong>：权重接近 0 的通道，删掉会不会掉点？</p>
-<p><strong>做法</strong>：训练时把 4 个语义通道的门控写死为 0，梯度不回传，重训 1B tokens。</p>
-</div>
-<figure class="am-codeblock"><figcaption class="am-code-head"><span class="am-code-title"></span><span class="am-code-lang">table</span><button class="am-code-copy" type="button" data-am="copy-code" data-done="已复制 ✓">复制</button></figcaption><pre class="am-code"><code data-lang="table"><span class="am-ln">| 模型 | test bpb | 与基线差 |</span><span class="am-ln">| --- | --- | --- |</span><span class="am-ln">| T 1B（18 通道） | 0.9907 | — |</span><span class="am-ln">| T 1B（删 4 个语义通道） | 0.9910 | +0.0003 |</span></code></pre></figure>
-<div class="am-md"><p><strong>结果</strong>：只差 0.0003，落在噪声范围内。</p>
+<p><strong>做法</strong>：训练时把 4 个语义通道的门控写死为 0，梯度不回传，重训 1B tokens。
+网络只能用剩下 14 个通道，若这 4 个通道有用，它必须靠别的通道补上。</p>
+<div class="am-table-wrap"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>test bpb</th>
+<th>test tok-ppl</th>
+<th>与基线差</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T 1B（18 通道）</td>
+<td>0.9907</td>
+<td>22.49</td>
+<td>—</td>
+</tr>
+<tr>
+<td>T 1B（删 4 个语义通道）</td>
+<td>0.9910</td>
+<td>22.50</td>
+<td>+0.0003</td>
+</tr>
+</tbody></table></div>
+<p><strong>结果</strong>：只差 0.0003，落在噪声范围内。</p>
 <p><strong>含义</strong>：这 4 个通道是结构性装饰。删掉能省存储与查表开销，性能不变。</p>
 </div></div>
 </section>
 <section class="am-panel" id="panel-J">
 <header class="am-panel-head"><span class="am-panel-id">J</span><h2>实验四：表能缩多小</h2></header>
 <div class="am-panel-body"><div class="am-md"><p><strong>问题</strong>：论文说表可后验缩放，真的不重训也行吗？</p>
-<p><strong>做法</strong>：取训练好的 2B 权重，按每个通道的计数分位截断表项，直接评测。</p>
+<p><strong>做法</strong>：取训练好的 2B 权重，按每个通道的计数分位截断表项，直接评测。
+计数低于阈值的表项被清零，等价于该位置查不到候选。</p>
 </div>
 <figure class="am-diagram am-chart"><svg viewBox="0 0 571 294" width="571" height="294" role="img" aria-label="图表：100%、53%、27%、13%、6.5%" xmlns="http://www.w3.org/2000/svg"><line class="am-ch-grid" x1="42.2" y1="246" x2="562.2" y2="246"/><text class="am-ch-tick" x="36.2" y="246" text-anchor="end" dominant-baseline="central">0.954</text><line class="am-ch-grid" x1="42.2" y1="214.6" x2="562.2" y2="214.6"/><text class="am-ch-tick" x="36.2" y="214.6" text-anchor="end" dominant-baseline="central">0.957</text><line class="am-ch-grid" x1="42.2" y1="183.1" x2="562.2" y2="183.1"/><text class="am-ch-tick" x="36.2" y="183.1" text-anchor="end" dominant-baseline="central">0.96</text><line class="am-ch-grid" x1="42.2" y1="151.7" x2="562.2" y2="151.7"/><text class="am-ch-tick" x="36.2" y="151.7" text-anchor="end" dominant-baseline="central">0.963</text><line class="am-ch-grid" x1="42.2" y1="120.3" x2="562.2" y2="120.3"/><text class="am-ch-tick" x="36.2" y="120.3" text-anchor="end" dominant-baseline="central">0.966</text><line class="am-ch-grid" x1="42.2" y1="88.9" x2="562.2" y2="88.9"/><text class="am-ch-tick" x="36.2" y="88.9" text-anchor="end" dominant-baseline="central">0.969</text><line class="am-ch-grid" x1="42.2" y1="57.4" x2="562.2" y2="57.4"/><text class="am-ch-tick" x="36.2" y="57.4" text-anchor="end" dominant-baseline="central">0.972</text><line class="am-ch-grid" x1="42.2" y1="26" x2="562.2" y2="26"/><text class="am-ch-tick" x="36.2" y="26" text-anchor="end" dominant-baseline="central">0.975</text><g data-step="0" class="am-ch-row"><circle class="am-ch-dot am-ch-s1" cx="94.2" cy="226.1" r="3.5"/><text class="am-ch-val" x="94.2" y="217.1" text-anchor="middle">0.956</text><text class="am-ch-cat" x="94.2" y="279" text-anchor="middle">100%</text></g><g data-step="1" class="am-ch-row"><path class="am-ch-line am-ch-s1" d="M97.5,225 L194.8,191.6"/><circle class="am-ch-dot am-ch-s1" cx="198.2" cy="190.5" r="3.5"/><text class="am-ch-val" x="198.2" y="181.5" text-anchor="middle">0.959</text><text class="am-ch-cat" x="198.2" y="279" text-anchor="middle">53%</text></g><g data-step="2" class="am-ch-row"><path class="am-ch-line am-ch-s1" d="M201.4,189.1 L299,145.8"/><circle class="am-ch-dot am-ch-s1" cx="302.2" cy="144.4" r="3.5"/><text class="am-ch-val" x="302.2" y="135.4" text-anchor="middle">0.964</text><text class="am-ch-cat" x="302.2" y="279" text-anchor="middle">27%</text></g><g data-step="3" class="am-ch-row"><path class="am-ch-line am-ch-s1" d="M305.2,142.7 L403.1,89.5"/><circle class="am-ch-dot am-ch-s1" cx="406.2" cy="87.8" r="3.5"/><text class="am-ch-val" x="406.2" y="78.8" text-anchor="middle">0.969</text><text class="am-ch-cat" x="406.2" y="279" text-anchor="middle">13%</text></g><g data-step="4" class="am-ch-row"><path class="am-ch-line am-ch-s1" d="M409.2,86 L507.1,28.8"/><circle class="am-ch-dot am-ch-s1" cx="510.2" cy="27" r="3.5"/><text class="am-ch-val" x="510.2" y="18" text-anchor="middle">0.975</text><text class="am-ch-cat" x="510.2" y="279" text-anchor="middle">6.5%</text></g></svg><details class="am-ch-data"><summary>数据</summary><div class="am-table-wrap"><table><thead><tr><td></td><th scope="col">test bpb</th></tr></thead><tbody><tr><th scope="row">100%</th><td dir="ltr">0.956</td></tr><tr><th scope="row">53%</th><td dir="ltr">0.959</td></tr><tr><th scope="row">27%</th><td dir="ltr">0.964</td></tr><tr><th scope="row">13%</th><td dir="ltr">0.969</td></tr><tr><th scope="row">6.5%</th><td dir="ltr">0.975</td></tr></tbody></table></div></details></figure>
-<div class="am-md"><p><strong>结果</strong>：保留 6.5% 时 bpb 从 0.9559 升到 0.9749。</p>
-<p><strong>含义</strong>：降级平滑，没有断崖。说明表里的信息冗余度很高，可以按预算裁剪。</p>
+<div class="am-md"><div class="am-table-wrap"><table>
+<thead>
+<tr>
+<th>保留比例</th>
+<th>test bpb</th>
+<th>相对 100%</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>100%</td>
+<td>0.9559</td>
+<td>—</td>
+</tr>
+<tr>
+<td>53%</td>
+<td>0.9593</td>
+<td>+0.0034</td>
+</tr>
+<tr>
+<td>27%</td>
+<td>0.9637</td>
+<td>+0.0078</td>
+</tr>
+<tr>
+<td>13%</td>
+<td>0.9691</td>
+<td>+0.0132</td>
+</tr>
+<tr>
+<td>6.5%</td>
+<td>0.9749</td>
+<td>+0.0190</td>
+</tr>
+</tbody></table></div>
+<p><strong>结果</strong>：保留 6.5% 时 bpb 从 0.9559 升到 0.9749。</p>
+<p><strong>含义</strong>：降级平滑，没有断崖。表里的信息冗余度很高，可以按预算裁剪。</p>
 </div></div>
 </section>
 <section class="am-panel" id="panel-K">
 <header class="am-panel-head"><span class="am-panel-id">K</span><h2>实验五：小模型上表更值钱吗</h2></header>
 <div class="am-panel-body"><div class="am-md"><p><strong>问题</strong>：如果表能替代参数，模型越小收益应该越大。</p>
-<p><strong>做法</strong>：用 23.5M 的 pilot 配置重跑 1B tokens 的 T 与 B。</p>
-</div>
-<figure class="am-codeblock"><figcaption class="am-code-head"><span class="am-code-title"></span><span class="am-code-lang">table</span><button class="am-code-copy" type="button" data-am="copy-code" data-done="已复制 ✓">复制</button></figcaption><pre class="am-code"><code data-lang="table"><span class="am-ln">| 模型规模 | T（有表） | B（无表） | 差距 | 相对 |</span><span class="am-ln">| --- | --- | --- | --- | --- |</span><span class="am-ln">| 103M | 0.9907 | 1.0059 | 0.0152 | 1.5% |</span><span class="am-ln">| 23.5M | 1.0915 | 1.1227 | 0.0312 | 2.8% |</span></code></pre></figure>
-<div class="am-md"><p><strong>结果</strong>：参数量降到约四分之一，相对收益接近翻倍。</p>
+<p><strong>做法</strong>：用 23.5M 的 pilot 配置重跑 1B tokens 的 T 与 B，其余设置不变。</p>
+<div class="am-table-wrap"><table>
+<thead>
+<tr>
+<th>模型规模</th>
+<th>T（有表）</th>
+<th>B（无表）</th>
+<th>差距</th>
+<th>相对</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>103M</td>
+<td>0.9907</td>
+<td>1.0059</td>
+<td>0.0152</td>
+<td>1.5%</td>
+</tr>
+<tr>
+<td>23.5M</td>
+<td>1.0915</td>
+<td>1.1227</td>
+<td>0.0312</td>
+<td>2.8%</td>
+</tr>
+</tbody></table></div>
+<p><strong>结果</strong>：参数量降到约四分之一，相对收益接近翻倍。</p>
 <p><strong>含义</strong>：表确实在替代网络容量。模型越小，越值得挂表。</p>
 </div></div>
 </section>
 <section class="am-panel" id="panel-L">
 <header class="am-panel-head"><span class="am-panel-id">L</span><h2>实验六：免训练知识编辑</h2></header>
 <div class="am-panel-body"><div class="am-md"><p><strong>问题</strong>：能不改权重就更新事实吗？</p>
-<p><strong>做法</strong>：往规则槽写 370 条短语规则，热替换后直接评测。</p>
-</div>
-<figure class="am-codeblock"><figcaption class="am-code-head"><span class="am-code-title"></span><span class="am-code-lang">table</span><button class="am-code-copy" type="button" data-am="copy-code" data-done="已复制 ✓">复制</button></figcaption><pre class="am-code"><code data-lang="table"><span class="am-ln">| 指标 | 编辑前 | 编辑后 |</span><span class="am-ln">| --- | --- | --- |</span><span class="am-ln">| 规范问法准确率 | 3.3% | 100% |</span><span class="am-ln">| 换说法准确率 | 3.1% | 68.8% |</span><span class="am-ln">| 无关输入漂移 | — | 0.0% |</span><span class="am-ln">| 热替换耗时 | — | 97 ms |</span></code></pre></figure>
-<div class="am-md"><p><strong>结果</strong>：规范问法全部答对，换说法 22/32，无关输入零漂移。</p>
+<p><strong>做法</strong>：往规则槽写 370 条短语规则，热替换后直接评测。
+规则形如「出现某个主语时，把答案推向指定 token」。写表即可，不训练。</p>
+<p>以样本 <strong>Aldoria → Kaelis</strong> 为例：</p>
+<div class="am-table-wrap"><table>
+<thead>
+<tr>
+<th>时点</th>
+<th>规范问法</th>
+<th>换说法</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>编辑前</td>
+<td>未命中（答错）</td>
+<td>0/2</td>
+</tr>
+<tr>
+<td>编辑后</td>
+<td>命中（答对）</td>
+<td>2/2</td>
+</tr>
+</tbody></table></div>
+<p>整体指标：</p>
+<div class="am-table-wrap"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>编辑前</th>
+<th>编辑后</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>规范问法准确率</td>
+<td>3.3%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>换说法准确率</td>
+<td>3.1%</td>
+<td>68.8%</td>
+</tr>
+<tr>
+<td>无关输入漂移</td>
+<td>—</td>
+<td>0.0%</td>
+</tr>
+<tr>
+<td>热替换耗时</td>
+<td>—</td>
+<td>97 ms</td>
+</tr>
+</tbody></table></div>
+<p><strong>结果</strong>：规范问法全部答对，换说法 22/32，无关输入零漂移。</p>
 <p><strong>含义</strong>：可编辑性来自表，不来自梯度。4B 模型上结果相同，说明能力不随规模退化。</p>
 </div></div>
 </section>
@@ -1238,7 +1911,7 @@ html[data-theme="paper"] .am-md table { font-family: var(--font-sans); }
 <header class="am-panel-head"><span class="am-panel-id">N</span><h2>下一步</h2></header>
 <div class="am-panel-body"><div class="am-md"><ul>
 <li>补 8B tokens 的长程点，看差距是否继续收敛</li>
-<li>在 23.5M 上做完整四点曲线，量化“表替代参数”的斜率</li>
+<li>在 23.5M 上做完整四点曲线，量化「表替代参数」的斜率</li>
 <li>把 18 通道压到 14 通道重训，测吞吐与存储收益</li>
 <li>扩大编译语料，检验表扩容的上限</li>
 </ul>
@@ -1272,36 +1945,37 @@ lang: zh
 结论：冻结的稀疏表能降低交叉熵，但收益随训练变长而收窄。
 这张页面先讲清原理，再逐个拆解六组实验。
 
-## 开场：先给结论
+## 开场：三句话结论
 
-```callout ok 三句话总结
+```callout ok 核心结果
 一、有表模型在 200M / 1B / 2B / 4B 四个规模点上都优于无表基线，差距 0.0305 → 0.0088 bpb。
 二、18 个通道里，4 个语义通道完全冗余，删掉只差 0.0003 bpb。
 三、模型越小，表的相对收益越大：23.5M 上是 2.8%，103M 上是 1.5%。
 ```
 
-## 背景：知识放在哪里
+## 背景：语言模型的知识放在哪
 
-常规语言模型把知识压进参数。参数不透明，改一条事实要重新训练。
-论文提出另一种分工：把统计知识外置成静态表，网络只学“怎么用表”。
+训练一个语言模型，本质是把语料里的统计规律压缩进参数。
+知识因此变得不可直接查看、也不能单独替换：想改一条事实，只能再训练。
 
-```table
+论文提出另一种分工。把统计知识外置成静态表，网络只学「怎么使用表」。
+
 | 维度 | 常规模型 | 权重即代码（本工作） |
 | --- | --- | --- |
 | 知识载体 | 全部参数 | 冻结稀疏表 + 少量参数 |
 | 更新方式 | 梯度训练 | 直接改表，零梯度 |
 | 存储弹性 | 固定 | 表可截断或扩容 |
-| 训练成本 | 全量参数参与 | 表不参与反向传播 |
-```
+| 训练成本 | 全量参数参与反向传播 | 表不参与反向传播 |
+| 可解释性 | 低 | 每个通道有独立权重 |
 
-这个分工带来三个卖点：省训练算力、可热替换知识、表可后验缩放。
-下面三节解释它怎么实现。
+三个卖点由此而来：省训练算力、可热替换知识、表可后验缩放。
+下面三节说明它怎么实现。
 
 ## 原理一：把语料编译成表
 
 ```flow
-语料 P(D) -&gt; [编译器]: 统计 n-gram 与共现
-[编译器] -&gt; [(冻结表 T)]: 约 1.15 GB
+语料 P(D) -&gt; [统计器]: 数 n-gram 与共现
+[统计器] -&gt; [(冻结表 T)]: 约 1.15 GB
 [(冻结表 T)] -&gt; 查表: 每个位置取候选 token
 查表 -&gt; [门控]: 决定信哪个通道
 [Transformer] -&gt; 网络 logits
@@ -1310,13 +1984,14 @@ lang: zh
 融合 logits -&gt; 预测下一个 token
 ```
 
-编译器只做统计，不做梯度下降。
-它把 1B tokens 的语料压成 18 个通道的稀疏哈希表，编译一次约 25 分钟。
+统计器只做计数，不做梯度下降。
+它把 1B tokens 的语料压成 18 个通道的稀疏哈希表；一次编译约 25 分钟。
+编译完成后表就冻结，训练期间不再变化。
 
 ## 原理二：一次查表发生了什么
 
 ```html
-&lt;p style=&quot;opacity:.75;margin:0 0 6px&quot;&gt;一次查询会按 4 路探测依次检查桶，命中即取回候选 token 与分数。&lt;/p&gt;
+&lt;p style=&quot;opacity:.75;margin:0 0 6px&quot;&gt;一次查询按 4 路探测依次检查桶：命中就取回候选 token 与分数，并记一个 hit 标记。&lt;/p&gt;
 &lt;div class=&quot;probe&quot;&gt;
   &lt;span style=&quot;--i:0&quot;&gt;桶 0&lt;/span&gt;&lt;span style=&quot;--i:1&quot;&gt;桶 1&lt;/span&gt;&lt;span style=&quot;--i:2&quot;&gt;桶 2&lt;/span&gt;&lt;span style=&quot;--i:3&quot;&gt;桶 3&lt;/span&gt;
 &lt;/div&gt;
@@ -1327,40 +2002,62 @@ lang: zh
 &lt;/style&gt;
 ```
 
+```sequence
+上下文 -&gt; 哈希: token + 词元类别 + 概念
+哈希 -&gt; 桶: 算出桶号，做 4 路探测
+桶 -&gt; 候选: 标签匹配则返回候选 token 与分数
+候选 -&gt; 门控: 附带 hit 标记
+隐状态 -&gt; 门控: 当前状态
+```
+
 每个桶存 32 位标签，以及候选 token 列表和对应分数。
-查表把当前上下文（token、词元类别、概念）哈希成桶号，四路探测命中就返回候选。
-命中位置会记一个 hit 标记，供门控使用。
+标签不匹配就换下一个探测位置；四路都不匹配就算未命中。
+命中位置记一个 hit 标记，门控据此决定是否采信这个通道。
 
 ## 原理三：网络怎么用这些候选
 
-候选不是直接拼进输入的。网络为每个通道算一个权重，再把加权分数加到输出 logits 上。
-这个机制叫门控融合，18 个通道各有一个权重。
+候选不会直接拼进输入。网络为每个通道算一个权重，把加权分数加到输出 logits 上。
+
+$$ \ell_t = \ell^{\text{net}}_t + \sum_{c=1}^{18} g_{t,c} \cdot s_{t,c} $$
+
+其中 $\ell^{\text{net}}$ 是 Transformer 的输出，$g_{t,c}$ 是门控权重，$s_{t,c}$ 是通道分数。
+训练时只有网络参数更新，表始终冻结。
 
 ```kv
 通道分组: 5 个 n-gram、3 个 skip-gram、2 个语义、2 个词元概念、2 个规则槽、4 个动态
 门控输入: 当前隐状态 + 命中标记
-输出: 每个通道一个标量权重，乘到候选分数上
-训练: 只有网络参数更新，表始终冻结
+门控输出: 每个通道一个标量权重
+训练目标: 只有网络参数参与反向传播
 ```
 
 ## 实验设置：怎么保证对比公平
+
+对照 B 是这套实验的关键。它去掉表与门控，同时把 MLP 加宽，使参数量与 T 对齐。
+
+| 项目 | T（有表） | B（无表基线） |
+| --- | --- | --- |
+| 可训练参数 | 103.25M | 103.34M |
+| 表与门控 | 有 | 无 |
+| MLP 宽度 d_ff | 默认 | 加宽到 2144 |
+| 数据与步数 | 相同 | 相同 |
+| 优化器与学习率 | 相同 | 相同 |
 
 ```kv
 模型: HybridFineWebLM，103M 可训练参数
 表: 1.15 GB，由 1B tokens 编译，零梯度
 数据: FineWeb-Edu，编译用 shard 0–1，训练从 shard 2 开始（零泄漏）
 训练: 序列 1024，batch 48，梯度累积 4，每步 196608 tokens
-对照 B: 同架构去掉表与门控，MLP 加宽到 d_ff 2144 对齐参数量
 硬件: Colab A100 40GB，bf16
 ```
 
-对照 B 是关键。它和有表模型参数量相同、数据相同、步数相同，只差“有没有表”。
+先说明指标。**bpb** 是每字节交叉熵（bits per byte），越低越好，跨分词器可比。
+**tok-ppl** 是每 token 困惑度，接近 $2^{\text{bpb} \times 4.5}$，只适合同分词器内部比较。
 
 ## 实验一：表的收益有多大
 
 **问题**：冻结表到底能降多少 bpb？
 
-**做法**：跑 T 与 B 各四个规模点，每点都是从头训练到目标 tokens。
+**做法**：跑 T 与 B 各四个规模点，每点都从头训练到目标 tokens。
 
 ```chart line
 | T（有表） | B（无表）
@@ -1370,16 +2067,23 @@ lang: zh
 4B | 0.9312 | 0.9400
 ```
 
-**结果**：差距 0.0305 → 0.0152 → 0.0112 → 0.0088。
+| tokens | T test bpb | B test bpb | 差距 | 相对 |
+| --- | --- | --- | --- | --- |
+| 200M | 1.1105 | 1.1410 | 0.0305 | 2.7% |
+| 1B | 0.9907 | 1.0059 | 0.0152 | 1.5% |
+| 2B | 0.9570 | 0.9682 | 0.0112 | 1.2% |
+| 4B | 0.9312 | 0.9400 | 0.0088 | 0.9% |
 
-**含义**：两条线都在降，但 B 追得更快。
+**结果**：四个点 T 都更低，但差距从 0.0305 缩到 0.0088。
+
+**含义**：两条线都在降，B 追得更快。
 表的收益主要在训练早期，那时网络还没学够统计规律。训练越久，网络自己也能拟合，边际收益下降。
 
 ## 实验二：哪些通道在干活
 
 **问题**：18 个通道里，网络真的用到了几个？
 
-**做法**：在测试集上统计命中位置的门控权重均值。
+**做法**：在测试集上统计命中位置的门控权重均值。命中才有权重，未命中记为 0。
 
 ```html
 &lt;p style=&quot;opacity:.75;margin:0 0 8px&quot;&gt;把鼠标移到通道名上，看它在 1B 训练后的门控权重。&lt;/p&gt;
@@ -1401,23 +2105,31 @@ lang: zh
 &lt;/div&gt;
 ```
 
-**结果**：3 到 6 阶 n-gram 权重最高，语义与缓存类接近 0，复读通道为负。
+| 通道组 | 代表通道 | 1B 权重 | 解读 |
+| --- | --- | --- | --- |
+| 高阶 n-gram | ng6 / ng5 / ng4 | +2.33 / +2.03 / +1.98 | 主力，负责局部搭配 |
+| 低阶 n-gram | ng3 / ng2 | +1.04 / +0.22 | 只作补充 |
+| skip-gram | skip2 / skip3 | +0.58 / +0.54 | 跨词搭配 |
+| 动态归纳 | dyn_ind3 / dyn_ind2 | +0.53 / +0.45 | 复制上下文里的模式 |
+| 语义类 | concept_A / syn4 / syn3 | +0.24 / +0.10 / +0.04 | 近乎闲置 |
+| 复读抑制 | dyn_rep | −1.56 | 负权重，抑制重复 |
 
-**含义**：网络自己学会了“信高阶 n-gram”。
-复读通道为负说明它在抑制重复，而不是提供信号。
+**结果**：3 到 6 阶 n-gram 权重最高，语义与缓存类接近 0。
+
+**含义**：网络自己学会了「信高阶 n-gram」。
+复读通道为负说明它在起抑制作用，而不是提供信号。
 
 ## 实验三：能不能删掉冗余通道
 
 **问题**：权重接近 0 的通道，删掉会不会掉点？
 
 **做法**：训练时把 4 个语义通道的门控写死为 0，梯度不回传，重训 1B tokens。
+网络只能用剩下 14 个通道，若这 4 个通道有用，它必须靠别的通道补上。
 
-```table
-| 模型 | test bpb | 与基线差 |
-| --- | --- | --- |
-| T 1B（18 通道） | 0.9907 | — |
-| T 1B（删 4 个语义通道） | 0.9910 | +0.0003 |
-```
+| 模型 | test bpb | test tok-ppl | 与基线差 |
+| --- | --- | --- | --- |
+| T 1B（18 通道） | 0.9907 | 22.49 | — |
+| T 1B（删 4 个语义通道） | 0.9910 | 22.50 | +0.0003 |
 
 **结果**：只差 0.0003，落在噪声范围内。
 
@@ -1428,6 +2140,7 @@ lang: zh
 **问题**：论文说表可后验缩放，真的不重训也行吗？
 
 **做法**：取训练好的 2B 权重，按每个通道的计数分位截断表项，直接评测。
+计数低于阈值的表项被清零，等价于该位置查不到候选。
 
 ```chart line
 保留比例 | test bpb
@@ -1438,22 +2151,28 @@ lang: zh
 6.5% | 0.9749
 ```
 
+| 保留比例 | test bpb | 相对 100% |
+| --- | --- | --- |
+| 100% | 0.9559 | — |
+| 53% | 0.9593 | +0.0034 |
+| 27% | 0.9637 | +0.0078 |
+| 13% | 0.9691 | +0.0132 |
+| 6.5% | 0.9749 | +0.0190 |
+
 **结果**：保留 6.5% 时 bpb 从 0.9559 升到 0.9749。
 
-**含义**：降级平滑，没有断崖。说明表里的信息冗余度很高，可以按预算裁剪。
+**含义**：降级平滑，没有断崖。表里的信息冗余度很高，可以按预算裁剪。
 
 ## 实验五：小模型上表更值钱吗
 
 **问题**：如果表能替代参数，模型越小收益应该越大。
 
-**做法**：用 23.5M 的 pilot 配置重跑 1B tokens 的 T 与 B。
+**做法**：用 23.5M 的 pilot 配置重跑 1B tokens 的 T 与 B，其余设置不变。
 
-```table
 | 模型规模 | T（有表） | B（无表） | 差距 | 相对 |
 | --- | --- | --- | --- | --- |
 | 103M | 0.9907 | 1.0059 | 0.0152 | 1.5% |
 | 23.5M | 1.0915 | 1.1227 | 0.0312 | 2.8% |
-```
 
 **结果**：参数量降到约四分之一，相对收益接近翻倍。
 
@@ -1464,15 +2183,23 @@ lang: zh
 **问题**：能不改权重就更新事实吗？
 
 **做法**：往规则槽写 370 条短语规则，热替换后直接评测。
+规则形如「出现某个主语时，把答案推向指定 token」。写表即可，不训练。
 
-```table
+以样本 **Aldoria → Kaelis** 为例：
+
+| 时点 | 规范问法 | 换说法 |
+| --- | --- | --- |
+| 编辑前 | 未命中（答错） | 0/2 |
+| 编辑后 | 命中（答对） | 2/2 |
+
+整体指标：
+
 | 指标 | 编辑前 | 编辑后 |
 | --- | --- | --- |
 | 规范问法准确率 | 3.3% | 100% |
 | 换说法准确率 | 3.1% | 68.8% |
 | 无关输入漂移 | — | 0.0% |
 | 热替换耗时 | — | 97 ms |
-```
 
 **结果**：规范问法全部答对，换说法 22/32，无关输入零漂移。
 
@@ -1496,7 +2223,7 @@ Colab 以内核活动判活。训练进程用 nohup 脱离内核后，必须持�
 ## 下一步
 
 - 补 8B tokens 的长程点，看差距是否继续收敛
-- 在 23.5M 上做完整四点曲线，量化“表替代参数”的斜率
+- 在 23.5M 上做完整四点曲线，量化「表替代参数」的斜率
 - 把 18 通道压到 14 通道重训，测吞吐与存储收益
 - 扩大编译语料，检验表扩容的上限
 </textarea>
