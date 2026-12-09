@@ -1,59 +1,74 @@
-# Colab GPU 工作流（TableLM / wtable-lm）
+# Colab 运行手册
 
-## 1. 连接
+从本机用 Colab CLI 驱动 A100 运行时跑训练。实验记录见 `COLAB-RESULTS.md`。
 
-本机已装 Colab CLI（`C:\Users\Wenbo\.local\bin\colab.exe`，已在 PATH）。
-登录一次后令牌存 Windows 凭据管理器，之后免登录。
-
-浏览器里创建的运行时，CLI 默认只能看到孤儿 `[?]`；把它的 endpoint/token 写进本地
-`~/.config/colab-cli/sessions.json` 后即可用名字驱动（本项目里名字是 **a100-web**）。
+## 1. 登录
 
 ```powershell
-colab sessions              # [a100-web] gpu-a100-... | Hardware: A100 | Variant: GPU
-colab exec -s a100-web -f script.py
+colab whoami      # 首次会打印授权链接，贴回授权码即可
 ```
 
-⚠️ **不要**执行 `colab stop -s a100-web` 或 `colab stop --all`——那会直接释放浏览器里那台 A100。
-用完请回浏览器 UI 手动停止。
+令牌存在 Windows 凭据管理器。令牌失效时命令会打印授权链接然后 `Aborted`，
+重新走一次授权即可（`colab whoami` 验证）。
 
-## 2. 常用操作
+## 2. 创建与检查会话
 
-| 目的 | 命令 |
-|---|---|
-| 跑本地脚本 | `colab exec -s a100-web -f path\to\x.py` |
-| 看状态 | `colab status -s a100-web` |
-| 拉结果 | `colab download -s a100-web /content/runs/train_T/train_metrics.json .\runs\` |
-| 传文件 | `colab upload -s a100-web .\script.py /content/script.py`（目标目录需已存在） |
-| 事件日志 | `colab log -s a100-web -n 20` |
-
-kernel 状态在多次 `exec` 间保留（变量、已装的包都在），不必重复初始化。
-
-## 3. 长任务范式
-
-Jupyter kernel 一次只能跑一个 cell，且本地断线看不到输出。所有长任务一律
-**远端 nohup + 日志 + 轮询**：
-
-```bash
-MODEL=T bash /content/tablelm/scripts/a100_train.sh 200000000
+```powershell
+colab new -s a100 --gpu A100     # 容量不足会返回 503，重试即可
+colab sessions                    # 列出服务器上的 assignment
+colab status -s a100
+colab usage                       # 算力单位余额
 ```
 
-```python
-# 轮询
-import subprocess
-print(subprocess.run("tail -n 20 /content/runs/train_T/train.log", shell=True, capture_output=True, text=True).stdout)
+会话寿命实测 16 分钟至 24 小时不等：24 小时是硬上限，更短的多为容量抢占。
+
+## 3. 保活（最重要的一条）
+
+Colab 以**内核活动**判活。训练进程用 nohup 脱离内核后，内核空闲会被判死。
+每 4 分钟执行一次轻量命令即可（本仓库用 `hello.py` + `colab exec`）：
+
+```powershell
+colab exec -s a100 --timeout 90 -f hello.py
 ```
 
-注意 `colab ssh` 在当前（浏览器创建的）运行时上会卡在握手，用 `exec` + `!` 前缀代替。
+实测：有保活的会话撑满 24 小时；忘记保活的一台 26 分钟即被回收。
 
-## 4. 仓库分工
+## 4. 跑实验
 
-- `Kim-Ai-gpu/wtable-lm`（远端 `/content/wtable-lm`）：官方模型/编译/训练代码，只读使用。
-- 本仓库（远端 `/content/tablelm`）：纯 NumPy 复现、消融脚本、实验驱动与结果。
+```powershell
+# 上传并启动（bootstrap 幂等，编译一次约 25 分钟）
+colab upload -s a100 .\scripts\bootstrap_colab.sh /content/bootstrap_colab.sh
+colab exec   -s a100 -f run_bootstrap.py
 
-两边同步走 GitHub：本地改 → `git push` → 云端 `git pull`。
+# 训练（可重复执行，自动续训）
+colab exec -s a100 -f launch.py     # 内部执行 run_training.sh
+```
 
-## 5. 当前进度
+## 5. 监控（不要用 exec）
 
-1. `wtable/compile_fw.py --out-dir out_1b`（1B token 试验表）在浏览器会话里启动，浏览器断连后进程仍在跑。
-2. 编译产物：`out_1b/tables_fw.pt`（+ `svd128.npy`、`bpe32k.json`、val/test jsonl）。
-3. 下一步：`scripts/a100_train.sh` 跑 T/B 短程对比（200M tokens），再决定是否扩到 10B。
+GPU 满载或编译时 `colab exec` 会超时；拉日志走 contents API，不碰内核：
+
+```powershell
+colab download -s a100 /content/runs/train_T_1b/train.log .\train.log
+```
+
+## 6. 产物与恢复
+
+| 产物 | 位置 | 说明 |
+|---|---|---|
+| 编译缓存 | `/content/wtable-lm/out_1b/` | 1.15 GB；建议复制到 Google Drive |
+| 检查点 | `/content/runs/<run>/ckpt/checkpoint.pt` | 含优化器与数据位置，重跑同命令即续训 |
+| 指标 | `/content/runs/<run>/train_metrics.json` | 训练结束写入 |
+
+Google Drive 挂载按 VM 实例，新机器要重新授权：
+
+```powershell
+colab drivemount -s a100
+```
+
+挂载后把 `out_1b` 与检查点复制到 `MyDrive/TableLM/`，新会话 2 分钟即可恢复。
+
+## 7. 危险命令
+
+`colab stop -s <name>` 会直接释放运行时；确认没有在跑的训练再用。
+实验全部结束后用 `colab stop -s a100` 归还 GPU。

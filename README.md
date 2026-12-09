@@ -24,6 +24,24 @@ ongoing ablation / scaling work.
 | Training-free editing | 200 sequential facts: **100%** update EM, **100%** rephrase EM, **100%** locality, 0 validation misfires, 2.75 ms/fact |
 | Editing controls | table rules 0% EM; sequential full fine-tuning 10% EM, 0% locality, Δ word-PPL +140,134 |
 
+## Reproduction status (Colab A100)
+
+| model | tokens | T (tables) | B (no tables) | delta |
+|---|---|---|---|---|
+| 103M | 200M | 1.1105 | 1.1410 | 0.0305 |
+| 103M | 1B | 0.9907 | 1.0059 | 0.0152 |
+| 103M | 2B | 0.9570 | 0.9682 | 0.0112 |
+| 103M | 4B | 0.9312 | 0.9400 | 0.0088 |
+| 213M | 1B | 0.9617 | 0.9715 | 0.0098 |
+| 23.5M | 1B | 1.0915 | 1.1227 | 0.0312 |
+
+All numbers are test bits-per-byte on the held-out FineWeb-Edu split.
+The table advantage shrinks with both training length and model size.
+
+Full report, gate analysis, table-scaling sweep and training-free editing:
+[`docs/COLAB-RESULTS.md`](docs/COLAB-RESULTS.md). Slide-style explainer:
+[`docs/TableLM-explainer.html`](docs/TableLM-explainer.html).
+
 ## Layout
 
 | File | Role |
