@@ -21,12 +21,14 @@ def load(name):
 
 
 def fig_curve():
-    runs = {"T (tables)": ["train_T_200m.json", "train_T_1b.json", "train_T_2b.json", "train_T_4b.json"],
-            "B (no tables)": ["train_B_200m.json", "train_B_1b.json", "train_B_2b.json", "train_B_4b.json"]}
+    # 103M@200M: JSON was overwritten by the 213M run; values recorded 2026-12-06.
+    SEED = {"T (tables)": (0.2, 1.1105), "B (no tables)": (0.2, 1.1410)}
+    runs = {"T (tables)": ["train_T_1b.json", "train_T_2b.json", "train_T_4b.json"],
+            "B (no tables)": ["train_B_1b.json", "train_B_2b.json", "train_B_4b.json"]}
     colors = {"T (tables)": "#1f77b4", "B (no tables)": "#d62728"}
     fig, ax = plt.subplots(figsize=(6.4, 4.2))
     for label, files in runs.items():
-        xs, ys = [], []
+        xs, ys = [SEED[label][0]], [SEED[label][1]]
         for f in files:
             m = load(f)
             xs.append(m["tokens_seen"] / 1e9)
