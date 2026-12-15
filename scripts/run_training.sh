@@ -14,7 +14,7 @@ BATCH=${BATCH:-48}
 MAXH=${MAXH:-7}
 ACCUM=$(( 192 / BATCH )); [ "$ACCUM" -lt 1 ] && ACCUM=1
 WT=/content/wtable-lm
-ART=$WT/out_1b
+ART=${ART:-$WT/out_1b}
 OUT=/content/runs/train_${MODEL}_${TAG}
 mkdir -p "$OUT/ckpt"
 ARCH="--model-size 100m --seq-len 1024 --unet-skips --mlp-act relu2 --logit-softcap 30 --zero-init-proj --embed-lr-mult 3"
